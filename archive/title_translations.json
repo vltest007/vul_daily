@@ -71,5 +71,9 @@
  "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw ｜ 攻击者在 CVSS 10.0 RCE 漏洞补丁发布仅一天后即瞄准 Ivanti ITSM",
  "Cisco warns of new Secure Email Gateway zero-day exploited in attacks": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks ｜ 思科警告安全邮件网关新 0day 已在攻击中被利用",
  "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability ｜ F5 警告两个已遭在野利用的漏洞，含严重 BIG-IP RCE 漏洞",
- "HP Wolf for AI isolates rogue AI agents and exposes shadow AI on PCs": "HP Wolf for AI isolates rogue AI agents and exposes shadow AI on PCs ｜ HP Wolf for AI 隔离失控 AI 智能体并发现 PC 上的影子 AI"
+ "HP Wolf for AI isolates rogue AI agents and exposes shadow AI on PCs": "HP Wolf for AI isolates rogue AI agents and exposes shadow AI on PCs ｜ HP Wolf for AI 隔离失控 AI 智能体并发现 PC 上的影子 AI",
+ "Attackers exploit Cisco Secure Email Gateway flaw that enables root access (CVE-2026-131530)": "Attackers exploit Cisco Secure Email Gateway flaw that enables root access (CVE-2026-131530) ｜ 攻击者利用思科安全邮件网关漏洞获取 root 权限（CVE-2026-131530）",
+ "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities": "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities ｜ F5 修复已遭在野利用的 BIG-IP APM 与 AI 安全漏洞",
+ "Fortinet Warns of Exploited FortiManager Vulnerability": "Fortinet Warns of Exploited FortiManager Vulnerability ｜ Fortinet 警告 FortiManager 漏洞已遭在野利用",
+ "Xage Security Raises $65 Million to Expand Zero Trust Platform": "Xage Security Raises $65 Million to Expand Zero Trust Platform ｜ Xage Security 融资 6500 万美元以扩展零信任平台"
 }

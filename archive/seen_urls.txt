@@ -802,3 +802,11 @@ https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html
 https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html
 https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/
 https://www.helpnetsecurity.com/2026/12/10/hp-wolf-for-ai/
+https://mp.weixin.qq.com/s/gXATulpr0-GDmFmLUv3xnw
+https://mp.weixin.qq.com/s/Ybvm0DS2IjZXhsAyTiEWWw
+https://mp.weixin.qq.com/s/RkHHuNjDhsx2Om6EaLAjUw
+https://mp.weixin.qq.com/s/oGfXF_usAiZd8_Yh_9bbvA
+https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/
+https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/
+https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/
+https://www.helpnetsecurity.com/2026/12/10/cve-2026-131530-cisco-email-gateway-exploitation/
