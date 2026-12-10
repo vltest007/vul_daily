@@ -89,5 +89,6 @@
  "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE ｜ Windows IIS2Bleed 漏洞可让黑客窃取 ASP.NET 密钥并获得远程代码执行",
  "Xage Security Raises $65 Million to Expand Zero Trust Platform": "Xage Security Raises $65 Million to Expand Zero Trust Platform ｜ Xage Security 融资 6500 万美元以扩展零信任平台",
  "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More ｜ 一周回顾：Exchange 0day、iPhone 漏洞利用工具包、AI 驱动攻击、虚假 MCP 服务器等",
- "【CVE-2026-142748】Windows IIS RCE POC": "【CVE-2026-142748】Windows IIS RCE POC ｜ Windows IIS 远程代码执行漏洞 POC"
+ "【CVE-2026-142748】Windows IIS RCE POC": "【CVE-2026-142748】Windows IIS RCE POC ｜ Windows IIS 远程代码执行漏洞 POC",
+ "Microsoft releases emergency patch for new IIS zero-day exploited in attacks": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks ｜ 微软发布紧急补丁，修复正遭攻击利用的 IIS 新零日漏洞"
 }
