@@ -810,3 +810,7 @@ https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerabil
 https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/
 https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/
 https://www.helpnetsecurity.com/2026/12/10/cve-2026-131530-cisco-email-gateway-exploitation/
+https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/
+https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/
+https://www.helpnetsecurity.com/2026/12/10/bitgo-managed-security/
+https://www.helpnetsecurity.com/2026/12/10/nemesiis-cve-2026-142748-exploitation/
