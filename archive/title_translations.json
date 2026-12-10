@@ -66,5 +66,10 @@
  "CVE-2026-0338 Idira PAM Self-Hosted - PVWA: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)": "CVE-2026-0338 Idira PAM Self-Hosted - PVWA: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM) ｜ 部署日志敏感信息泄露（中危）",
  "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability ｜ 思科警告又一安全邮件网关漏洞已遭在野利用",
  "Critical NemesIIS Microsoft flaw now widely exploited in attacks": "Critical NemesIIS Microsoft flaw now widely exploited in attacks ｜ 微软 NemesIIS 严重漏洞已在攻击中被广泛利用",
- "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access ｜ 黑客利用思科安全邮件网关漏洞，可获取完全 Root 权限"
+ "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access ｜ 黑客利用思科安全邮件网关漏洞，可获取完全 Root 权限",
+ "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups ｜ Apache 修复严重 HTTP/2 缺陷，使用反向 DNS 查询的服务器可能遭 RCE",
+ "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw ｜ 攻击者在 CVSS 10.0 RCE 漏洞补丁发布仅一天后即瞄准 Ivanti ITSM",
+ "Cisco warns of new Secure Email Gateway zero-day exploited in attacks": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks ｜ 思科警告安全邮件网关新 0day 已在攻击中被利用",
+ "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability ｜ F5 警告两个已遭在野利用的漏洞，含严重 BIG-IP RCE 漏洞",
+ "HP Wolf for AI isolates rogue AI agents and exposes shadow AI on PCs": "HP Wolf for AI isolates rogue AI agents and exposes shadow AI on PCs ｜ HP Wolf for AI 隔离失控 AI 智能体并发现 PC 上的影子 AI"
 }
