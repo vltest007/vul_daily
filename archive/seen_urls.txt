@@ -828,3 +828,7 @@ https://mp.weixin.qq.com/s/v2ahjAFdwajNcFNOS0yiwQ
 https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html
 https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/
 https://securelist.com/tr/cve-2026-142748-nemesiis/122238/
+https://mp.weixin.qq.com/s/k-Uf0kZfKCk07f4YWcK5aA
+https://mp.weixin.qq.com/s/cF9q_bERZGjL5sOswX8Q0g
+https://mp.weixin.qq.com/s/iXIChJ4rd4jxnvbPxtJEAQ
+https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/
