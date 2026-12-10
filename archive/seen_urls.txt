@@ -814,3 +814,17 @@ https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-co
 https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/
 https://www.helpnetsecurity.com/2026/12/10/bitgo-managed-security/
 https://www.helpnetsecurity.com/2026/12/10/nemesiis-cve-2026-142748-exploitation/
+https://mp.weixin.qq.com/s/d-bWwLsMIJbipU2jHZ9lXg
+https://mp.weixin.qq.com/s/l9cF-7ggUl-b504ExnwhAw
+https://mp.weixin.qq.com/s/9KLNVax0BjgneIbMSGLOCA
+https://mp.weixin.qq.com/s/ncuM9m5j2jga4WMvkC1oSg
+https://mp.weixin.qq.com/s/Ffqxk0HBozAENEMoFxwdTA
+https://mp.weixin.qq.com/s/6cd6BNSReEEpKLSasN1f5g
+https://mp.weixin.qq.com/s/tENNr4HBkEdSCxtnE7yRCw
+https://mp.weixin.qq.com/s/91wniVuzdVGYeGp9TOSCBQ
+https://mp.weixin.qq.com/s/KTo2TE_aPVEremn5qF5WMw
+https://mp.weixin.qq.com/s/N482hR2JtL2LE46mx0z1Ig
+https://mp.weixin.qq.com/s/v2ahjAFdwajNcFNOS0yiwQ
+https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html
+https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/
+https://securelist.com/tr/cve-2026-142748-nemesiis/122238/

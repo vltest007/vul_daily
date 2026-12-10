@@ -79,5 +79,8 @@
  "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says ｜ 美联社消息：AI 攻击波及至少 17 个州的失业救济系统，7 个州门户网站被迫下线",
  "Attackers hit IIS servers via NemesIIS, steal keys that outlast the patch (CVE-2026-142748)": "Attackers hit IIS servers via NemesIIS, steal keys that outlast the patch (CVE-2026-142748) ｜ 攻击者利用 NemesIIS 攻击 IIS 服务器，窃取补丁后仍然有效的密钥（CVE-2026-142748）",
  "BitGo brings digital asset security expertise to code reviews and penetration testing": "BitGo brings digital asset security expertise to code reviews and penetration testing ｜ BitGo 将数字资产安全专长引入代码审计与渗透测试",
- "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix ｜ ChatGPT 网页版与 Codex 出现故障，OpenAI 正在陆续推送修复"
+ "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix ｜ ChatGPT 网页版与 Codex 出现故障，OpenAI 正在陆续推送修复",
+ "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts ｜ ASP.NET NemesIIS 严重漏洞正遭大规模利用，超过 2200 台主机受影响",
+ "Critical RCE vulnerability in Microsoft IIS ASP.NET (CVE-2026-142748)": "Critical RCE vulnerability in Microsoft IIS ASP.NET (CVE-2026-142748) ｜ 微软 IIS ASP.NET 严重远程代码执行漏洞（CVE-2026-142748）",
+ "Exploitation of NemesIIS .NET Framework Flaw Surges": "Exploitation of NemesIIS .NET Framework Flaw Surges ｜ NemesIIS .NET Framework 漏洞利用数量激增"
 }
