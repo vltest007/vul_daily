@@ -99,5 +99,8 @@
   "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw ｜ 微软为又一处已遭利用的 IIS 漏洞发布带外修复",
   "Microsoft rushes out emergency patch for new exploited IIS vulnerability (CVE-2026-105519)": "Microsoft rushes out emergency patch for new exploited IIS vulnerability (CVE-2026-105519) ｜ 微软紧急推送补丁，修复正遭利用的 IIS 新漏洞（CVE-2026-105519）",
   "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability ｜ Palo Alto 防火墙遭利用新修复 SAML 漏洞发起的攻击",
-  "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit ｜ SharePoint 零日漏洞在补丁发布前两个月已遭利用，NetScaler 遭固件级持久 Bootkit 攻击"
+  "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit ｜ SharePoint 零日漏洞在补丁发布前两个月已遭利用，NetScaler 遭固件级持久 Bootkit 攻击",
+  "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories ｜ GitHub 证实约 4300 个内部仓库遭入侵，企业客户数据泄露",
+  "Sembi ASPM scans code and config files for exposed credentials": "Sembi ASPM scans code and config files for exposed credentials ｜ Sembi ASPM 扫描代码与配置文件中暴露的凭据",
+  "TuxCare Pulse flags new vulnerabilities in software teams have already shipped": "TuxCare Pulse flags new vulnerabilities in software teams have already shipped ｜ TuxCare Pulse 标记软件团队已交付软件中存在的新漏洞"
 }
