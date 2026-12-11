@@ -92,5 +92,6 @@
   "【CVE-2026-142748】Windows IIS RCE POC": "【CVE-2026-142748】Windows IIS RCE POC ｜ Windows IIS 远程代码执行漏洞 POC",
   "Microsoft releases emergency patch for new IIS zero-day exploited in attacks": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks ｜ 微软发布紧急补丁，修复正遭攻击利用的 IIS 新零日漏洞",
   "Exposed ransomware server reveals 238 compromised FortiGate firewalls": "Exposed ransomware server reveals 238 compromised FortiGate firewalls ｜ 暴露的勒索软件服务器揭示 238 台遭攻陷的 FortiGate 防火墙",
-  "Microsoft Releases Update to Address CVE-2026-105519": "Microsoft Releases Update to Address CVE-2026-105519 ｜ 微软发布更新以修复 CVE-2026-105519"
+  "Microsoft Releases Update to Address CVE-2026-105519": "Microsoft Releases Update to Address CVE-2026-105519 ｜ 微软发布更新以修复 CVE-2026-105519",
+  "Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw": "Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw ｜ 微软发布紧急补丁，修复又一个正遭在野利用的 IIS 远程代码执行漏洞"
 }
