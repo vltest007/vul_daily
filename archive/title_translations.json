@@ -106,5 +106,7 @@
   "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban ｜ 其他新闻：美国网络司令部遭黑客攻击、名人护照信息泄露、中国汽车禁令",
   "FL Studio tells users 'please update' to fix code execution flaw": "FL Studio tells users 'please update' to fix code execution flaw ｜ FL Studio 提醒用户「请更新」以修复代码执行漏洞",
   "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data ｜ 黑客利用 Vite 严重漏洞，通过隐藏在电池化学数据中的 Shellcode 部署 Havoc 恶意软件",
-  "Unpatched critical orjson Python library flaws allow code execution": "Unpatched critical orjson Python library flaws allow code execution ｜ orjson Python 库未修复的严重漏洞可导致代码执行"
+  "Unpatched critical orjson Python library flaws allow code execution": "Unpatched critical orjson Python library flaws allow code execution ｜ orjson Python 库未修复的严重漏洞可导致代码执行",
+  "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys ｜ NemesIIS 漏洞利用激增，攻击者大肆搜寻 ASP.NET 密钥",
+  "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th) ｜ NemesIIS 利用 Cmd-X 头部执行命令——Infocon 状态恢复「绿色」（12 月 11 日周五）"
 }
