@@ -998,3 +998,4 @@ https://mp.weixin.qq.com/s/MByo7wmQfdfELeHoTk-Ofw
 https://www.helpnetsecurity.com/2026/12/14/deloitte-breach-exposes-employees-bank-account-numbers-compensation-details/
 https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html
 https://fortiguard.fortinet.com/psirt/FG-IR-26-297
+https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/
