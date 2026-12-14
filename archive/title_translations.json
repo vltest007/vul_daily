@@ -119,5 +119,7 @@
   "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers ｜ Etherscan 称攻击者利用 ASP.NET 和 IIS 漏洞入侵部分服务器",
   "Critical Vite Vulnerability Exploited Before CVE Publication": "Critical Vite Vulnerability Exploited Before CVE Publication ｜ Vite 严重漏洞在 CVE 编号发布前已遭利用",
   "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks ｜ 研究人员确认 Kryptos Logic 为 Predator 间谍软件攻击所用零日漏洞的供应方",
-  "Deloitte breach exposes employees’ bank account numbers, compensation details": "Deloitte breach exposes employees’ bank account numbers, compensation details ｜ 德勤数据泄露事件暴露员工银行账号与薪酬信息"
+  "Deloitte breach exposes employees’ bank account numbers, compensation details": "Deloitte breach exposes employees’ bank account numbers, compensation details ｜ 德勤数据泄露事件暴露员工银行账号与薪酬信息",
+  "SSHole password authentication bypass (CVE-2026-123158)": "SSHole password authentication bypass (CVE-2026-123158) ｜ SSHole 密码认证绕过漏洞（CVE-2026-123158）",
+  "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More ｜ ⚡ 每周回顾：微软 IIS 0day、iPhone 间谍软件、加密钱包植入程序、假冒 AI 工具等"
 }
