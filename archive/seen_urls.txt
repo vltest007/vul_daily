@@ -992,3 +992,5 @@ https://www.helpnetsecurity.com/2026/12/14/litellm-24-7-million-funding/
 https://mp.weixin.qq.com/s/aCuNuVphhDR3evJn3fPj5w
 https://mp.weixin.qq.com/s/7xO1GoexRbaWAwGRkc6cuA
 https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html
+https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html
+https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/
