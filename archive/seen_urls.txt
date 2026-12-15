@@ -1017,3 +1017,5 @@ https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-
 https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/
 https://www.helpnetsecurity.com/2026/12/15/cve-2026-140097-vite-dev-server-vulnerability-exploited/
 https://mp.weixin.qq.com/s/o4-sKpUtkcXmtUEv6uZ4Vw
+https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html
+https://www.helpnetsecurity.com/2026/12/15/pkware-data-exposure-map/
