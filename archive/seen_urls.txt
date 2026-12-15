@@ -1024,3 +1024,7 @@ https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm
 https://mp.weixin.qq.com/s/yatrAYyK53zdRe53sl-ESg
 https://mp.weixin.qq.com/s/ZkFLgBCD6tYBTgM-oF5Xfw
 https://mp.weixin.qq.com/s/8VExVmtp8C18n24QNNwjcQ
+https://mp.weixin.qq.com/s/j4gVLZ6dAlWtN_L4v-fU6Q
+https://mp.weixin.qq.com/s/BAfJuoL6q7bKxSKo5qYxkA
+https://mp.weixin.qq.com/s/tgIiuRo8w4moBXBRncpUJA
+https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/
