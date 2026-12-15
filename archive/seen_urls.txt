@@ -1000,3 +1000,4 @@ https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html
 https://fortiguard.fortinet.com/psirt/FG-IR-26-297
 https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/
 https://mp.weixin.qq.com/s/UIqSd6exYFf0AqwuOrXGyw
+https://mp.weixin.qq.com/s/4MX0uOlstgE3FbYjet7Tiw
