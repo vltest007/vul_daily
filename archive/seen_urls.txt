@@ -1001,3 +1001,8 @@ https://fortiguard.fortinet.com/psirt/FG-IR-26-297
 https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/
 https://mp.weixin.qq.com/s/UIqSd6exYFf0AqwuOrXGyw
 https://mp.weixin.qq.com/s/4MX0uOlstgE3FbYjet7Tiw
+https://mp.weixin.qq.com/s/PD1xCAMfluVbFqgZ4tmTPA
+https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/
+https://www.helpnetsecurity.com/2026/12/15/tom-gallagher-microsoft-scaling-vulnerability-response/
+https://www.helpnetsecurity.com/2026/12/15/rapidfort-fixing-open-source-vulnerabilities/
+https://www.helpnetsecurity.com/2026/12/15/vigilo-open-source-ai-penetration-testing/
