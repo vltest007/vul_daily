@@ -137,5 +137,7 @@
   "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack ｜ 疑似 AI 智能体利用 Citrix NetScaler 严重漏洞，在六小时攻击中窃取配置",
   "Vulnerability Exploited in Chrome Among 347 Fixed by Apple": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple ｜ 苹果修复的 347 个漏洞中包括一个已在 Chrome 中遭利用的漏洞",
   "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses ｜ 苹果 iOS 27.3 再现 iCloud 专用代理（Private Relay）缺陷，真实 IP 地址暴露",
-  "PKWARE offers free data exposure map to guide post-quantum migration": "PKWARE offers free data exposure map to guide post-quantum migration ｜ PKWARE 提供免费数据暴露地图，指导后量子迁移"
+  "PKWARE offers free data exposure map to guide post-quantum migration": "PKWARE offers free data exposure map to guide post-quantum migration ｜ PKWARE 提供免费数据暴露地图，指导后量子迁移",
+  "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs ｜ Bex 供应链攻击将生产环境密钥泄露进公开的 GitHub Actions 日志",
+  "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers ｜ 自我传播的 NemesIIS 蠕虫瞄准存在漏洞的服务器"
 }

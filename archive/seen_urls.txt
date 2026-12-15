@@ -1019,3 +1019,5 @@ https://www.helpnetsecurity.com/2026/12/15/cve-2026-140097-vite-dev-server-vulne
 https://mp.weixin.qq.com/s/o4-sKpUtkcXmtUEv6uZ4Vw
 https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html
 https://www.helpnetsecurity.com/2026/12/15/pkware-data-exposure-map/
+https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html
+https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers
