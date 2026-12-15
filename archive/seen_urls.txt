@@ -1010,3 +1010,10 @@ https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html
 https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/
 https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/
 https://www.helpnetsecurity.com/2026/12/15/apple-27-3-software-updates/
+https://mp.weixin.qq.com/s/YyxHXwweEGc3Esev4i6Hww
+https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html
+https://thehackernews.com/2026/12/citizen-developer-security-why-every.html
+https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/
+https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/
+https://www.helpnetsecurity.com/2026/12/15/cve-2026-140097-vite-dev-server-vulnerability-exploited/
+https://mp.weixin.qq.com/s/o4-sKpUtkcXmtUEv6uZ4Vw

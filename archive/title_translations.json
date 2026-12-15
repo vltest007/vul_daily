@@ -130,5 +130,10 @@
   "Hackers automate NemesIIS exploitation with self-spreading malware": "Hackers automate NemesIIS exploitation with self-spreading malware ｜ 黑客借助自我传播恶意软件自动化开展 NemesIIS 漏洞利用",
   "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers ｜ 自我传播蠕虫利用 ASP.NET 严重 RCE 漏洞感染微软 IIS 服务器",
   "Apple 27.3 updates expand Siri AI’s reach into personal data": "Apple 27.3 updates expand Siri AI’s reach into personal data ｜ 苹果 27.3 系列更新将 Siri AI 的触角进一步伸向个人数据",
-  "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days ｜ 美国安全公司被指向 Predator 间谍软件制造商提供零日漏洞武器"
+  "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days ｜ 美国安全公司被指向 Predator 间谍软件制造商提供零日漏洞武器",
+  "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands ｜ 公民开发者安全：凭据层持续扩张之际，为何每位开发者都需要防护栏",
+  "Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud credentials (CVE-2026-140097)": "Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud credentials (CVE-2026-140097) ｜ 已遭利用：Vite 开发服务器漏洞被用于植入后门、窃取 AI 与云凭据（CVE-2026-140097）",
+  "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations ｜ 针对发动机制造商的供应链攻击波及数百家组织",
+  "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack ｜ 疑似 AI 智能体利用 Citrix NetScaler 严重漏洞，在六小时攻击中窃取配置",
+  "Vulnerability Exploited in Chrome Among 347 Fixed by Apple": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple ｜ 苹果修复的 347 个漏洞中包括一个已在 Chrome 中遭利用的漏洞"
 }
