@@ -1006,3 +1006,5 @@ https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-b
 https://www.helpnetsecurity.com/2026/12/15/tom-gallagher-microsoft-scaling-vulnerability-response/
 https://www.helpnetsecurity.com/2026/12/15/rapidfort-fixing-open-source-vulnerabilities/
 https://www.helpnetsecurity.com/2026/12/15/vigilo-open-source-ai-penetration-testing/
+https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html
+https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/
