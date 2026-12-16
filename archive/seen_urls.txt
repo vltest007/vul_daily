@@ -1141,3 +1141,6 @@ https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadl
 https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/
 https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability/
 https://www.helpnetsecurity.com/2026/12/16/broadcom-truesource-data-services/
+https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html
+https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html
+https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383/

@@ -159,5 +159,8 @@
   "CISA warns of critical VMware vCenter Server flaw exploited in attacks": "CISA warns of critical VMware vCenter Server flaw exploited in attacks ｜ CISA 警告：VMware vCenter Server 严重漏洞已遭攻击利用",
   "Exploited SAP NetWeaver SAML vulnerability hands attackers super user access (CVE-2026-120017)": "Exploited SAP NetWeaver SAML vulnerability hands attackers super user access (CVE-2026-120017) ｜ SAP NetWeaver SAML 漏洞已遭利用，攻击者可获超级用户权限（CVE-2026-120017）",
   "Recently Patched FortiWeb Vulnerability Comes Under Attack": "Recently Patched FortiWeb Vulnerability Comes Under Attack ｜ 近期修复的 FortiWeb 漏洞已遭攻击利用",
-  "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure ｜ 真正的挑战不在最后期限，而在于摸清自身暴露面"
+  "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure ｜ 真正的挑战不在最后期限，而在于摸清自身暴露面",
+  "Attackers use FortiWeb flaw to steal configs, break into internal apps (CVE-2026-142383)": "Attackers use FortiWeb flaw to steal configs, break into internal apps (CVE-2026-142383) ｜ 攻击者利用 FortiWeb 漏洞窃取配置、入侵内部应用（CVE-2026-142383）",
+  "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself ｜ 德国利用 Keenadu 后门本身向感染该后门的安卓设备推送安全警报",
+  "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection ｜ 新型 Pendlock Rust 后门仅在攻击者批准的电脑上运行以规避检测"
 }
