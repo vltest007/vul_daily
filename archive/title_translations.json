@@ -141,5 +141,7 @@
   "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs ｜ Bex 供应链攻击将生产环境密钥泄露进公开的 GitHub Actions 日志",
   "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers ｜ 自我传播的 NemesIIS 蠕虫瞄准存在漏洞的服务器",
   "Hackers breach Redsys payment gateway, 500,000 credit cards exposed": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed ｜ 黑客入侵 Redsys 支付网关，50 万张信用卡信息泄露",
-  "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain ｜ 针对德国发动机诊断系统的智能体攻击迅速蔓延至供应链"
+  "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain ｜ 针对德国发动机诊断系统的智能体攻击迅速蔓延至供应链",
+  "0security: Open-source AI security agents": "0security: Open-source AI security agents ｜ 0security：开源 AI 安全智能体",
+  "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks ｜ CISA 警示 VMware vCenter 与 ONLYOFFICE 严重漏洞已遭真实攻击利用"
 }
