@@ -143,5 +143,9 @@
   "Hackers breach Redsys payment gateway, 500,000 credit cards exposed": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed ｜ 黑客入侵 Redsys 支付网关，50 万张信用卡信息泄露",
   "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain ｜ 针对德国发动机诊断系统的智能体攻击迅速蔓延至供应链",
   "0security: Open-source AI security agents": "0security: Open-source AI security agents ｜ 0security：开源 AI 安全智能体",
-  "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks ｜ CISA 警示 VMware vCenter 与 ONLYOFFICE 严重漏洞已遭真实攻击利用"
+  "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks ｜ CISA 警示 VMware vCenter 与 ONLYOFFICE 严重漏洞已遭真实攻击利用",
+  "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day ｜ CISA 敦促立即修复已遭 0day 在野利用的 OnlyOffice 漏洞",
+  "CISA: Ransomware gangs now exploiting VMware auth bypass flaw": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw ｜ CISA：勒索软件团伙已开始利用 VMware 认证绕过漏洞",
+  "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack ｜ VMware vCenter 严重漏洞在 AI 辅助攻击中遭利用",
+  "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution": "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution ｜ Pickle 攻击：威胁行为者如何利用 AI 模型与 PyInstaller 实施隐蔽代码执行"
 }

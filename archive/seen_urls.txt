@@ -1093,3 +1093,11 @@ https://mp.weixin.qq.com/s/vCE_it75Yv1lLFDtLVWcuQ
 https://mp.weixin.qq.com/s/R0kGpKXy1KMfnpglaUl5Pg
 https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html
 https://www.helpnetsecurity.com/2026/12/16/0security-open-source-ai-security-agents/
+https://mp.weixin.qq.com/s/AM0i8qr8tdRXL_bVr0c30A
+https://mp.weixin.qq.com/s/JRmxGOU-YTdoKY0oIt7Hzw
+https://mp.weixin.qq.com/s/bOGW4jBGW3SRF-y-tIH9ZQ
+https://mp.weixin.qq.com/s/0jDzbRTJX-7jN_MXISG68w
+https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/
+https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/
+https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/
+https://securelist.com/python-pickle-exploitation/122317/
