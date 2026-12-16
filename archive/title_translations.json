@@ -147,5 +147,10 @@
   "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day ｜ CISA 敦促立即修复已遭 0day 在野利用的 OnlyOffice 漏洞",
   "CISA: Ransomware gangs now exploiting VMware auth bypass flaw": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw ｜ CISA：勒索软件团伙已开始利用 VMware 认证绕过漏洞",
   "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack ｜ VMware vCenter 严重漏洞在 AI 辅助攻击中遭利用",
-  "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution": "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution ｜ Pickle 攻击：威胁行为者如何利用 AI 模型与 PyInstaller 实施隐蔽代码执行"
+  "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution": "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution ｜ Pickle 攻击：威胁行为者如何利用 AI 模型与 PyInstaller 实施隐蔽代码执行",
+  "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images ｜ GitLab 修复严重 ExifTool 漏洞，特制图片可致代码执行",
+  "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts ｜ 黑客利用 CVSS 10.0 满分 SAP NetWeaver 漏洞攻击特权账户",
+  "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks ｜ 最高危级别 SAP NetWeaver 漏洞已遭攻击利用",
+  "NemesIIS hits Trend Micro; self-spreading worm hunts for vulnerable IIS servers": "NemesIIS hits Trend Micro; self-spreading worm hunts for vulnerable IIS servers ｜ NemesIIS 袭击趋势科技；自我传播蠕虫搜寻存在漏洞的 IIS 服务器",
+  "Two more Acronis Backup plugin vulnerabilities exploited in targeted attacks": "Two more Acronis Backup plugin vulnerabilities exploited in targeted attacks ｜ Acronis Backup 插件又有两个漏洞遭针对性攻击利用"
 }
