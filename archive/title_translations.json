@@ -154,5 +154,10 @@
   "NemesIIS hits Trend Micro; self-spreading worm hunts for vulnerable IIS servers": "NemesIIS hits Trend Micro; self-spreading worm hunts for vulnerable IIS servers ｜ NemesIIS 袭击趋势科技；自我传播蠕虫搜寻存在漏洞的 IIS 服务器",
   "Two more Acronis Backup plugin vulnerabilities exploited in targeted attacks": "Two more Acronis Backup plugin vulnerabilities exploited in targeted attacks ｜ Acronis Backup 插件又有两个漏洞遭针对性攻击利用",
   "Oracle Patches 797 Vulnerabilities With December 2026 CSPU": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU ｜ Oracle 发布 2026 年 12 月关键补丁更新（CSPU），修复 797 个漏洞",
-  "Trend Micro Hacked via NemesIIS Vulnerability": "Trend Micro Hacked via NemesIIS Vulnerability ｜ 趋势科技遭 NemesIIS 漏洞入侵"
+  "Trend Micro Hacked via NemesIIS Vulnerability": "Trend Micro Hacked via NemesIIS Vulnerability ｜ 趋势科技遭 NemesIIS 漏洞入侵",
+  "Broadcom expands TrueSource Data Services with risk-based vulnerability management": "Broadcom expands TrueSource Data Services with risk-based vulnerability management ｜ 博通扩展 TrueSource 数据服务，引入基于风险的漏洞管理能力",
+  "CISA warns of critical VMware vCenter Server flaw exploited in attacks": "CISA warns of critical VMware vCenter Server flaw exploited in attacks ｜ CISA 警告：VMware vCenter Server 严重漏洞已遭攻击利用",
+  "Exploited SAP NetWeaver SAML vulnerability hands attackers super user access (CVE-2026-120017)": "Exploited SAP NetWeaver SAML vulnerability hands attackers super user access (CVE-2026-120017) ｜ SAP NetWeaver SAML 漏洞已遭利用，攻击者可获超级用户权限（CVE-2026-120017）",
+  "Recently Patched FortiWeb Vulnerability Comes Under Attack": "Recently Patched FortiWeb Vulnerability Comes Under Attack ｜ 近期修复的 FortiWeb 漏洞已遭攻击利用",
+  "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure ｜ 真正的挑战不在最后期限，而在于摸清自身暴露面"
 }

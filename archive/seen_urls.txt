@@ -1131,3 +1131,13 @@ https://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587417&idx=2&sn=3208ed
 https://mp.weixin.qq.com/s/MQVcb01jF6zgq0CllDhwbA
 https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/
 https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/
+https://mp.weixin.qq.com/s/08AYFi545H9xUy_FYUPzEA
+https://mp.weixin.qq.com/s/ozYCFllHFkt0mVT4hAlhog
+https://mp.weixin.qq.com/s/qWfjZo77NO32NH_0ABRAaw
+https://mp.weixin.qq.com/s/QBDzaMyUG417QRkoVXqeuA
+https://mp.weixin.qq.com/s/uooQTOhzmmtYwIaDfhzM_A
+https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/
+https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/
+https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/
+https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability/
+https://www.helpnetsecurity.com/2026/12/16/broadcom-truesource-data-services/
