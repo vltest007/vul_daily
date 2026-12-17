@@ -177,5 +177,8 @@
   "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs ｜ 黑客利用 Barracuda 严重漏洞劫持邮件安全网关并清除日志",
   "Harness automates container image hardening to accelerate zero-day remediation": "Harness automates container image hardening to accelerate zero-day remediation ｜ Harness 自动化容器镜像加固，加速零日漏洞修复",
   "New GhostBroker Android malware uses 133 exploits to root devices": "New GhostBroker Android malware uses 133 exploits to root devices ｜ 新型 GhostBroker 安卓恶意软件使用 133 个漏洞利用代码 root 设备",
-  "Product showcase: ANY.RUN helps SOCs triage and respond to more threats with same resources": "Product showcase: ANY.RUN helps SOCs triage and respond to more threats with same resources ｜ 产品展示：ANY.RUN 帮助安全运营中心以同等资源分诊并响应更多威胁"
+  "Product showcase: ANY.RUN helps SOCs triage and respond to more threats with same resources": "Product showcase: ANY.RUN helps SOCs triage and respond to more threats with same resources ｜ 产品展示：ANY.RUN 帮助安全运营中心以同等资源分诊并响应更多威胁",
+  "Code Execution Flaw in Cisco Firewalls Exploited in Attacks": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks ｜ 思科防火墙代码执行漏洞在攻击中遭利用",
+  "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability ｜ 微软警示 IIS2Bleed 漏洞已遭在野利用",
+  "Microsoft: Windows IIS2Bleed flaw now exploited in attacks": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks ｜ 微软：Windows IIS2Bleed 漏洞现已遭攻击利用"
 }
