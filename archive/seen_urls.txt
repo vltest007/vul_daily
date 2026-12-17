@@ -1216,3 +1216,7 @@ https://mp.weixin.qq.com/s/kv3Euz0OFwA-FBDcfC1QjQ
 https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/
 https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/
 https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/
+https://mp.weixin.qq.com/s/nEoJWwAExGUj4C-8rcbmbw
+https://mp.weixin.qq.com/s/nzSPS_QZ-XmXLolZGBfv9g
+https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/
+https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos/

@@ -180,5 +180,7 @@
   "Product showcase: ANY.RUN helps SOCs triage and respond to more threats with same resources": "Product showcase: ANY.RUN helps SOCs triage and respond to more threats with same resources ｜ 产品展示：ANY.RUN 帮助安全运营中心以同等资源分诊并响应更多威胁",
   "Code Execution Flaw in Cisco Firewalls Exploited in Attacks": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks ｜ 思科防火墙代码执行漏洞在攻击中遭利用",
   "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability ｜ 微软警示 IIS2Bleed 漏洞已遭在野利用",
-  "Microsoft: Windows IIS2Bleed flaw now exploited in attacks": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks ｜ 微软：Windows IIS2Bleed 漏洞现已遭攻击利用"
+  "Microsoft: Windows IIS2Bleed flaw now exploited in attacks": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks ｜ 微软：Windows IIS2Bleed 漏洞现已遭攻击利用",
+  "Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524)": "Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524) ｜ 思科防火墙最高危 RCE 漏洞正遭活跃攻击（CVE-2026-131524）",
+  "US Justice Department Reportedly Hacked via NemesIIS Vulnerability": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability ｜ 据报道美国司法部因 NemesIIS 漏洞遭黑客入侵"
 }
