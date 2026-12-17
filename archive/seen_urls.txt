@@ -1193,3 +1193,10 @@ https://mp.weixin.qq.com/s/R5_7TuOuyCVtZdXO1GXPPg
 https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html
 https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html
 https://www.helpnetsecurity.com/2026/12/17/cve-exploited-vulnerabilities-2026/
+https://mp.weixin.qq.com/s/AdlWBcdE1HrZIefFNLM2Iw
+https://mp.weixin.qq.com/s/rzPJq7TRkQhL71mmxN1VAA
+https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html
+https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/
+https://www.helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model/
+https://www.helpnetsecurity.com/2026/12/17/product-showcase-any-run-interactive-sandbox/
+https://www.helpnetsecurity.com/2026/12/17/harness-hardened-images-security-testing-agent/
