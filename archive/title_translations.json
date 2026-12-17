@@ -169,5 +169,8 @@
   "Hackers exploit critical FortiWeb flaw to create rogue admin accounts": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts ｜ 黑客利用 FortiWeb 严重漏洞创建流氓管理员账户",
   "Hostelworld data breach exposes guest bookings, contact details": "Hostelworld data breach exposes guest bookings, contact details ｜ Hostelworld 数据泄露事件暴露住客预订信息与联系方式",
   "Security advisories aren’t always the starting gun for exploitation": "Security advisories aren’t always the starting gun for exploitation ｜ 安全通告并不总是漏洞利用的发令枪",
-  "The real challenge isn’t the deadline, it’s knowing your exposure": "The real challenge isn’t the deadline, it’s knowing your exposure ｜ 真正的挑战不是截止日期，而是清楚自己的暴露面"
+  "The real challenge isn’t the deadline, it’s knowing your exposure": "The real challenge isn’t the deadline, it’s knowing your exposure ｜ 真正的挑战不是截止日期，而是清楚自己的暴露面",
+  "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data ｜ Drupal 警告严重 JSON:API 漏洞已遭在野利用，可泄露受限数据",
+  "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching ｜ 黑客利用 FortiWeb 严重漏洞植入打补丁后仍存活的管理员后门",
+  "CVEs have doubled this year, but the Vulnpocalypse hasn’t arrived": "CVEs have doubled this year, but the Vulnpocalypse hasn’t arrived ｜ 今年 CVE 数量翻倍，但「漏洞末日」并未到来"
 }
