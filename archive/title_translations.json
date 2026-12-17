@@ -190,5 +190,8 @@
   "Redis Development Systems Hacked, Customer Data Exposed": "Redis Development Systems Hacked, Customer Data Exposed ｜ Redis开发系统遭黑客入侵，客户数据泄露",
   "PHP fixes two critical RCE flaws in Apache mod_php": "PHP fixes two critical RCE flaws in Apache mod_php ｜ PHP修复Apache mod_php中两个严重RCE漏洞",
   "PHP Security Updates Resolve Critical Code Execution Vulnerabilities": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities ｜ PHP安全更新修复严重代码执行漏洞",
-  "Redis suffers security breach exposing customer database backups": "Redis suffers security breach exposing customer database backups ｜ Redis遭遇安全入侵导致客户数据库备份暴露"
+  "Redis suffers security breach exposing customer database backups": "Redis suffers security breach exposing customer database backups ｜ Redis遭遇安全入侵导致客户数据库备份暴露",
+  "Booking.com warns of third-party breach exposing ID verification data": "Booking.com warns of third-party breach exposing ID verification data ｜ Booking.com 警告第三方泄露事件暴露身份验证数据",
+  "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution ｜ Node.js 26 JSON.parse 严重漏洞或致未认证远程代码执行",
+  "What We Missed: Chinese Code Found in Air Force's Platform One": "What We Missed: Chinese Code Found in Air Force's Platform One ｜ 我们遗漏了什么：美国空军 Platform One 平台中发现中国代码"
 }
