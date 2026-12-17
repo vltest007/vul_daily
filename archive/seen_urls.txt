@@ -1149,3 +1149,7 @@ https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html
 https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/
 https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/
 https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/
+https://mp.weixin.qq.com/s/DssD74pkLUqC1jfPQWS5eQ
+https://mp.weixin.qq.com/s/cjdu4TUTbFWwGCrMwdzJrw
+https://mp.weixin.qq.com/s/tkpXJa24Zy1VnR3Lv1DaBw
+https://mp.weixin.qq.com/s/bEXmusDZFTnQFScA9ZBm8w
