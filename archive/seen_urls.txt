@@ -1220,3 +1220,12 @@ https://mp.weixin.qq.com/s/nEoJWwAExGUj4C-8rcbmbw
 https://mp.weixin.qq.com/s/nzSPS_QZ-XmXLolZGBfv9g
 https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/
 https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos/
+https://mp.weixin.qq.com/s/yjwtM4vcpPRIqarrxLLQVQ
+https://mp.weixin.qq.com/s/o0s20S2opT1Q-rOkTIIlBQ
+https://mp.weixin.qq.com/s/9Y-DOuy-N7ykUqlpz16T9w
+https://mp.weixin.qq.com/s/KR57pFGYfpswX4E_dJJVVA
+https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html
+https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html
+https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/
+https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/
+https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/
