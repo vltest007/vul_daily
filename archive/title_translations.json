@@ -198,5 +198,6 @@
   "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution ｜ ServiceNow AI 平台严重漏洞已遭攻击利用，可致未认证代码执行",
   "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts ｜ VMware 四个严重漏洞可致虚拟机逃逸与宿主机任意代码执行",
   "Old OT vulnerabilities can stay dangerous for years": "Old OT vulnerabilities can stay dangerous for years ｜ 老旧 OT 漏洞多年后仍可保持危险性",
-  "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability ｜ SonicWall 警告 SMA 1000 严重漏洞疑遭利用尝试"
+  "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability ｜ SonicWall 警告 SMA 1000 严重漏洞疑遭利用尝试",
+  "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks ｜ 黑客利用 Acronis Backup 另外两个漏洞实施 cPanel 提权攻击"
 }
