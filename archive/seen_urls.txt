@@ -1235,3 +1235,10 @@ https://www.securityweek.com/php-security-updates-resolve-critical-code-executio
 https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html
 https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/
 https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one
+https://mp.weixin.qq.com/s/UuhlV9fOouwB9HsYMMVRtA
+https://mp.weixin.qq.com/s/dNmx73xywkZqM08QUEdCIA
+https://mp.weixin.qq.com/s/NNJoIoyGFfizDJrzVioi2g
+https://mp.weixin.qq.com/s/ZepbwFLhb_7SCNIUarGByw
+https://mp.weixin.qq.com/s/WnUhjgmxaqDWLF2EvQM4xg
+https://mp.weixin.qq.com/s/ZB8PRKYm4IngoWjtjC2t-Q
+https://mp.weixin.qq.com/s/rg0a9Eq-6kG2PHz_BkFgKQ
