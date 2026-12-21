@@ -1519,3 +1519,8 @@ https://nvd.nist.gov/vuln/detail/CVE-2026-156338
 https://nvd.nist.gov/vuln/detail/CVE-2026-156530
 https://nvd.nist.gov/vuln/detail/CVE-2026-156532
 https://nvd.nist.gov/vuln/detail/CVE-2026-156577
+https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html
+https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/
+https://nvd.nist.gov/vuln/detail/CVE-2026-155815
+https://nvd.nist.gov/vuln/detail/CVE-2026-156488
+https://nvd.nist.gov/vuln/detail/CVE-2026-156489
