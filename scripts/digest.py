@@ -7,7 +7,9 @@
 + sources.json "nvd" 块配置的 NVD API 源（JSON，客户端按 CVSS 分数与
 设备/邮件/系统/知名应用关键词过滤，移动 App 类直接丢弃），
 关键词过滤、全局 seen_urls.txt 去重、合并写入当天清单并更新 index.json。
-（2026-12-21 用户批准：删除 MRXN 源；新增 ZDI RSS 与 NVD API，归入「漏洞披露平台」分节。）
+（2026-12-21 用户批准：删除 MRXN 源；新增 ZDI RSS 与 NVD API，归入「漏洞披露平台」分节。
+同日用户批准：sources.json 顶层 drop_keywords 全局标题排除词——任何源的标题命中即弃，
+当前配置 ["macos"]，苹果桌面系统条目不入清单；NVD keep_keywords 亦不再含 macos。）
 
 扩展规则（2026-12-10 用户批准）：
 1. 纯外文标题追加中文翻译：翻译映射存于 archive/title_translations.json
@@ -411,8 +413,11 @@ def main():
         for t, u in items:
             fetched[group].append((t, u))
 
-    # ---- 关键词过滤 ----
-    kept = {g: [(t, u) for t, u in fetched[g] if hit(t, KEYWORDS)] for g in GROUPS}
+    # ---- 关键词过滤 + 全局排除词（drop_keywords 命中即弃，对所有源生效） ----
+    drop_kw = cfg.get("drop_keywords", [])
+    kept = {g: [(t, u) for t, u in fetched[g]
+                if hit(t, KEYWORDS) and not (drop_kw and hit(t, drop_kw))]
+            for g in GROUPS}
 
     # ---- 全局去重 ----
     seen_path = ARCH / "seen_urls.txt"

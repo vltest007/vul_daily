@@ -1,5 +1,6 @@
 {
-  "comment": "RSS 源配置（2026-12-10 用户批准接入 14 个；2026-12-21 用户批准新增 ZDI、删除 MRXN、新增 NVD API）。group 决定当天文件中的分节；filter=true 表示走关键词过滤；days 为发布时间窗口（按 pubDate，无日期则保留）。原始 3 源（ChainReactors/BruceFeIix/Doonsec）逻辑固定在 scripts/digest.py 中，不在此配置。nvd 块为 NVD API 源（JSON，非 RSS）：days 为发布窗口；min_score 为各 CVSS 版本最高分下限（9.0 即任一版本评 CRITICAL）；drop_keywords 先判（移动 App 等不关注类，命中即弃）；keep_keywords 后判（设备/邮件服务器/系统/知名应用，命中任一才保留）。",
+  "comment": "RSS 源配置（2026-12-10 用户批准接入 14 个；2026-12-21 用户批准新增 ZDI、删除 MRXN、新增 NVD API；同日批准顶层 drop_keywords 全局排除 macOS 条目）。group 决定当天文件中的分节；filter=true 表示走关键词过滤；days 为发布时间窗口（按 pubDate，无日期则保留）。原始 3 源（ChainReactors/BruceFeIix/Doonsec）逻辑固定在 scripts/digest.py 中，不在此配置。顶层 drop_keywords 为全局标题排除词（忽略大小写子串匹配，命中即弃，对所有源生效，在关键词过滤阶段一并判定）。nvd 块为 NVD API 源（JSON，非 RSS）：days 为发布窗口；min_score 为各 CVSS 版本最高分下限（9.0 即任一版本评 CRITICAL）；drop_keywords 先判（移动 App 等不关注类，命中即弃）；keep_keywords 后判（设备/邮件服务器/系统/知名应用，命中任一才保留；不含 macos——纯 macOS CVE 不保留，多平台 CVE 仍可由其他词保留，标题含 macOS 的再被顶层 drop_keywords 拦截）。",
+  "drop_keywords": ["macos"],
   "rss_sources": [
     { "name": "The Hacker News", "group": "国际安全媒体", "url": "https://feeds.feedburner.com/TheHackersNews", "filter": true, "days": 7, "enabled": true },
     { "name": "BleepingComputer", "group": "国际安全媒体", "url": "https://www.bleepingcomputer.com/feed/", "filter": true, "days": 7, "enabled": true },
@@ -48,7 +49,7 @@
       "mail security", "spamassassin", "roundcube", "mail server", "smtp server",
       "imap server", "pop3 server", "horde groupware", "coremail", "squirrelmail", "snappymail",
       "windows", "linux kernel", "ubuntu", "debian", "red hat", "rhel", "centos", "suse",
-      "macos", "freebsd", "chromeos", "chrome os", "esxi", "vcenter", "vsphere", "hyper-v",
+      "freebsd", "chromeos", "chrome os", "esxi", "vcenter", "vsphere", "hyper-v",
       "kvm", "kubernetes", "docker", "containerd", "runc", "openshift", "systemd", "glibc",
       "openssl", "sudo", "polkit", "grub", "samba", "active directory", "domain controller",
       "sql server", "oracle database", "mysql", "postgresql", "mariadb", "redis", "mongodb",
