@@ -1511,3 +1511,11 @@ https://mp.weixin.qq.com/s/P_bLpSwJcaD58w-3B4_dtQ
 https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/
 https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/
 https://thedfirreport.com/2026/12/14/crushftp-exploit-leads-to-data-exfiltration-and-inc-ransomware/
+https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/
+https://nvd.nist.gov/vuln/detail/CVE-2026-134176
+https://nvd.nist.gov/vuln/detail/CVE-2026-152231
+https://nvd.nist.gov/vuln/detail/CVE-2026-156256
+https://nvd.nist.gov/vuln/detail/CVE-2026-156338
+https://nvd.nist.gov/vuln/detail/CVE-2026-156530
+https://nvd.nist.gov/vuln/detail/CVE-2026-156532
+https://nvd.nist.gov/vuln/detail/CVE-2026-156577
