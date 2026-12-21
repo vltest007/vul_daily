@@ -1524,3 +1524,4 @@ https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-br
 https://nvd.nist.gov/vuln/detail/CVE-2026-155815
 https://nvd.nist.gov/vuln/detail/CVE-2026-156488
 https://nvd.nist.gov/vuln/detail/CVE-2026-156489
+https://nvd.nist.gov/vuln/detail/CVE-2026-70625
