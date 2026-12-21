@@ -254,5 +254,7 @@
   "ZDI-26-1283: VMware Workstation vmware-authd Link Following Local Privilege Escalation Vulnerability": "ZDI-26-1283: VMware Workstation vmware-authd Link Following Local Privilege Escalation Vulnerability ｜ VMware Workstation vmware-authd 链接跟随本地权限提升漏洞",
   "ZDI-26-1284: VMware Workstation vmware-authd Use of Untrusted Environment Variable Local Privilege Escalation Vulnerability": "ZDI-26-1284: VMware Workstation vmware-authd Use of Untrusted Environment Variable Local Privilege Escalation Vulnerability ｜ VMware Workstation vmware-authd 使用不可信环境变量本地权限提升漏洞",
   "ZDI-26-1285: Apache Pinot create Deserialization of Untrusted Data Remote Code Execution Vulnerability": "ZDI-26-1285: Apache Pinot create Deserialization of Untrusted Data Remote Code Execution Vulnerability ｜ Apache Pinot create 反序列化不可信数据远程代码执行漏洞",
-  "Critical Keycloak flaw reportedly exploited to hijack accounts": "Critical Keycloak flaw reportedly exploited to hijack accounts ｜ Keycloak 严重漏洞据称已被利用劫持账户"
+  "Critical Keycloak flaw reportedly exploited to hijack accounts": "Critical Keycloak flaw reportedly exploited to hijack accounts ｜ Keycloak 严重漏洞据称已被利用劫持账户",
+  "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist ｜ FBI 曝光朝鲜关联假冒区块链公司，涉 63 亿美元币安盗窃案",
+  "RedAmon: Open-source AI penetration testing": "RedAmon: Open-source AI penetration testing ｜ RedAmon：开源 AI 渗透测试工具"
 }
