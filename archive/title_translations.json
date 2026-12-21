@@ -270,5 +270,8 @@
   "CVE-2026-156316: Floci 1.5.10 before 2.7.0 contains an improper privilege management vulnerability in CodeBuild emulation that allows unauthenticated...": "CVE-2026-156316: Floci 1.5.10 before 2.7.0 contains an improper privilege management vulnerability in CodeBuild emulation that allows unauthenticated... ｜ Floci 1.5.10（2.7.0 之前）CodeBuild 模拟功能存在权限管理不当漏洞，允许未认证……",
   "CVE-2026-156317: Floci 1.5.8 before 2.7.0 contains an external control of file path vulnerability in Lambda hot-reload that allows unauthenticated attackers...": "CVE-2026-156317: Floci 1.5.8 before 2.7.0 contains an external control of file path vulnerability in Lambda hot-reload that allows unauthenticated attackers... ｜ Floci 1.5.8（2.7.0 之前）Lambda 热重载存在文件路径外部可控漏洞，允许未认证攻击者……",
   "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations ｜ 英伟达调查事件后，国会加紧收紧 AI 出口管制",
-  "Konami data breach may have exposed up to 2.24 million accounts dating back to 2003": "Konami data breach may have exposed up to 2.24 million accounts dating back to 2003 ｜ 科乐美数据泄露事件或已暴露多达 224 万个账户，涉及数据最早可追溯至 2003 年"
+  "Konami data breach may have exposed up to 2.24 million accounts dating back to 2003": "Konami data breach may have exposed up to 2.24 million accounts dating back to 2003 ｜ 科乐美数据泄露事件或已暴露多达 224 万个账户，涉及数据最早可追溯至 2003 年",
+  "CrushFTP Exploit Leads to Data Exfiltration and INC Ransomware": "CrushFTP Exploit Leads to Data Exfiltration and INC Ransomware ｜ CrushFTP 漏洞利用导致数据外泄并引发 INC 勒索软件攻击",
+  "Max-Severity Vulnerabilities Patched in Apache Traffic Server": "Max-Severity Vulnerabilities Patched in Apache Traffic Server ｜ Apache Traffic Server 修复最高严重级别漏洞",
+  "Nestlé data breach exposed information of 1 million accounts": "Nestlé data breach exposed information of 1 million accounts ｜ 雀巢数据泄露事件暴露 100 万个账户信息"
 }

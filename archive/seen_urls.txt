@@ -1507,3 +1507,7 @@ https://mp.weixin.qq.com/s/MjxqM0J3Z1SzBXFFTeKnLA
 https://mp.weixin.qq.com/s/TiDS--nmv9B57JNXbNdUog
 https://mp.weixin.qq.com/s/TYG40C2xnOzVKT4BW3u_Zg
 https://www.helpnetsecurity.com/2026/12/21/konami-data-breach-2-24-million-accounts/
+https://mp.weixin.qq.com/s/P_bLpSwJcaD58w-3B4_dtQ
+https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/
+https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/
+https://thedfirreport.com/2026/12/14/crushftp-exploit-leads-to-data-exfiltration-and-inc-ransomware/
