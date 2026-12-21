@@ -3,8 +3,11 @@
 """security-daily-digest 抓取管线。
 
 每次自动化运行执行本脚本（见 /cursor/stores/automation/memories/MEMORIES.md）：
-原始 4 源（ChainReactors / BruceFeIix / Doonsec / MRXN）+ sources.json 中的 RSS 源，
-关键词过滤（MRXN 除外）、全局 seen_urls.txt 去重、合并写入当天清单并更新 index.json。
+原始 3 源（ChainReactors / BruceFeIix / Doonsec）+ sources.json 中的 RSS 源
++ sources.json "nvd" 块配置的 NVD API 源（JSON，客户端按 CVSS 分数与
+设备/邮件/系统/知名应用关键词过滤，移动 App 类直接丢弃），
+关键词过滤、全局 seen_urls.txt 去重、合并写入当天清单并更新 index.json。
+（2026-12-21 用户批准：删除 MRXN 源；新增 ZDI RSS 与 NVD API，归入「漏洞披露平台」分节。）
 
 扩展规则（2026-12-10 用户批准）：
 1. 纯外文标题追加中文翻译：翻译映射存于 archive/title_translations.json
@@ -57,8 +60,8 @@ HOT = [
     "紧急修复", "emergency patch", "CVE",
 ]
 
-GROUPS = ["ChainReactors", "BruceFeIix", "Doonsec", "MRXN",
-          "国际安全媒体", "厂商研究与实验室", "厂商公告"]
+GROUPS = ["ChainReactors", "BruceFeIix", "Doonsec",
+          "国际安全媒体", "厂商研究与实验室", "厂商公告", "漏洞披露平台"]
 
 TRANS_PATH = ARCH / "title_translations.json"
 TRANS_SEP = "｜"
@@ -155,6 +158,60 @@ def parse_feed(raw):
                 dt = dt.replace(tzinfo=timezone.utc)
             items.append((clean(t), (l or "").strip(), dt))
     return items
+
+
+def parse_nvd(body, cfg):
+    """解析 NVD API 2.0 响应，返回 (items, api_total, note)。
+
+    过滤规则（均可在 sources.json "nvd" 块配置）：
+    1. 分数：所有可用 CVSS 版本 baseScore 的最高分 >= min_score（9.0 即任一版本 CRITICAL）；
+    2. drop_keywords 命中（移动 App、WordPress 插件等不关注类）直接丢弃；
+    3. keep_keywords（设备/邮件服务器/系统/知名应用）命中任一才保留。
+    标题取 "CVE-ID: 描述首句"，链接指向 NVD 详情页。
+    """
+    try:
+        data = json.loads(body.decode("utf-8", "replace"))
+    except Exception:
+        return [], 0, "json parse error"
+    min_score = float(cfg.get("min_score", 9.0))
+    keep_kw = [k.lower() for k in cfg.get("keep_keywords", [])]
+    drop_kw = [k.lower() for k in cfg.get("drop_keywords", [])]
+    vulns = data.get("vulnerabilities", [])
+    total = data.get("totalResults", len(vulns))
+    items = []
+    for v in vulns:
+        c = v.get("cve", {})
+        cid = c.get("id", "")
+        if not cid:
+            continue
+        desc = ""
+        for d in c.get("descriptions", []):
+            if d.get("lang") == "en":
+                desc = d.get("value", "")
+                break
+        scores = []
+        for mlist in c.get("metrics", {}).values():
+            for m in mlist if isinstance(mlist, list) else []:
+                s = (m.get("cvssData") or {}).get("baseScore")
+                if isinstance(s, (int, float)):
+                    scores.append(float(s))
+        if not scores or max(scores) < min_score:
+            continue
+        text = f"{cid} {desc}".lower()
+        if any(k in text for k in drop_kw):
+            continue
+        if keep_kw and not any(k in text for k in keep_kw):
+            continue
+        first = re.split(r"(?<=[.!?])\s", desc.strip())[0] if desc.strip() else cid
+        first = re.sub(r"\s+", " ", first).strip()
+        title = f"{cid}: {first}"
+        if len(title) > 160:
+            title = title[:157].rsplit(" ", 1)[0].rstrip() + "..."
+        items.append((title, f"https://nvd.nist.gov/vuln/detail/{cid}"))
+    note = f"ok, {total} published, kept {len(items)}"
+    if total > len(vulns):
+        note += " (truncated)"
+    return items, total, note
 
 
 def cluster_keys(title):
@@ -293,17 +350,25 @@ def main():
              ((NOW - timedelta(days=7)).isocalendar()[0], (NOW - timedelta(days=7)).isocalendar()[1])}
     doonsec = [("Doonsec", f"https://wechat.doonsec.com/new/weekly_detail/?year={y}&week={w}")
                for y, w in sorted(weeks, reverse=True)]
-    # ---- 原始源 d：mrxn ----
-    mrxn = [("MRXN", "https://mrxn.net/rss.php")]
-
     jobs = [("picker", g, u) for g, u in picker] + \
-           [("doonsec", g, u) for g, u in doonsec] + \
-           [("rss", g, u) for g, u in mrxn]
+           [("doonsec", g, u) for g, u in doonsec]
 
     cfg = json.loads((ROOT / "sources.json").read_text(encoding="utf-8"))
     rss_cfgs = [s for s in cfg.get("rss_sources", []) if s.get("enabled")]
     for s in rss_cfgs:
         jobs.append(("rss", s["group"], s["url"]))
+
+    # ---- NVD API 源：近 N 天发布的新 CVE（JSON，客户端过滤） ----
+    nvd_cfg = cfg.get("nvd", {})
+    if nvd_cfg.get("enabled"):
+        nvd_days = int(nvd_cfg.get("days", 2))
+        nvd_end = datetime.now(timezone.utc)
+        nvd_start = nvd_end - timedelta(days=nvd_days)
+        nvd_url = ("https://services.nvd.nist.gov/rest/json/cves/2.0/"
+                   f"?pubStartDate={nvd_start.strftime('%Y-%m-%dT%H:%M:%S.000Z')}"
+                   f"&pubEndDate={nvd_end.strftime('%Y-%m-%dT%H:%M:%S.000Z')}"
+                   "&resultsPerPage=2000")
+        jobs.append(("nvd", nvd_cfg.get("group", "漏洞披露平台"), nvd_url))
 
     with ThreadPoolExecutor(max_workers=8) as ex:
         results = list(ex.map(lambda j: fetch(j[2]), jobs))
@@ -322,16 +387,23 @@ def main():
             items = [(clean(m.group(1)), m.group(2)) for m in md_re.finditer(body.decode("utf-8", "replace"))]
         elif kind == "doonsec":
             items = [(clean(m.group(2)), m.group(1)) for m in dz_re.finditer(body.decode("utf-8", "replace"))]
+        elif kind == "nvd":
+            items, api_total, nvd_note = parse_nvd(body, nvd_cfg)
+            ent = per_src.setdefault(key, {"group": group, "parsed": 0, "note": "ok"})
+            ent["parsed"] += api_total
+            ent["note"] = nvd_note
+            for t, u in items:
+                fetched[group].append((t, u))
+            continue
         else:
-            # MRXN 保持原规则：全收，不看日期；其余 RSS 按配置的 days 窗口过滤
-            days = 0 if group == "MRXN" else next(
-                (s.get("days", 7) for s in rss_cfgs if s["url"] == url), 7)
-            window_start = now_utc - timedelta(days=days) if days else None
+            # RSS 按配置的 days 窗口过滤（无日期的条目保留）
+            days = next((s.get("days", 7) for s in rss_cfgs if s["url"] == url), 7)
+            window_start = now_utc - timedelta(days=days)
             items = []
             for t, l, dt in parse_feed(body):
                 if not l:
                     continue
-                if window_start and dt is not None and dt < window_start:
+                if dt is not None and dt < window_start:
                     continue
                 items.append((t, l))
         ent = per_src.setdefault(key, {"group": group, "parsed": 0, "note": "ok"})
@@ -339,13 +411,8 @@ def main():
         for t, u in items:
             fetched[group].append((t, u))
 
-    # ---- 关键词过滤（MRXN 全收） ----
-    kept = {g: [] for g in GROUPS}
-    for g in GROUPS:
-        if g == "MRXN":
-            kept[g] = fetched[g]
-        else:
-            kept[g] = [(t, u) for t, u in fetched[g] if hit(t, KEYWORDS)]
+    # ---- 关键词过滤 ----
+    kept = {g: [(t, u) for t, u in fetched[g] if hit(t, KEYWORDS)] for g in GROUPS}
 
     # ---- 全局去重 ----
     seen_path = ARCH / "seen_urls.txt"

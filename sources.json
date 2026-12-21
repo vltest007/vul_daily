@@ -1,5 +1,5 @@
 {
-  "comment": "新增 RSS 源配置（2026-12-10 用户批准接入 14 个）。group 决定当天文件中的分节；filter=true 表示走关键词过滤；days 为发布时间窗口（按 pubDate，无日期则保留）。原始 4 源（ChainReactors/BruceFeIix/Doonsec/MRXN）逻辑固定在 scripts/digest.py 中，不在此配置。",
+  "comment": "RSS 源配置（2026-12-10 用户批准接入 14 个；2026-12-21 用户批准新增 ZDI、删除 MRXN、新增 NVD API）。group 决定当天文件中的分节；filter=true 表示走关键词过滤；days 为发布时间窗口（按 pubDate，无日期则保留）。原始 3 源（ChainReactors/BruceFeIix/Doonsec）逻辑固定在 scripts/digest.py 中，不在此配置。nvd 块为 NVD API 源（JSON，非 RSS）：days 为发布窗口；min_score 为各 CVSS 版本最高分下限（9.0 即任一版本评 CRITICAL）；drop_keywords 先判（移动 App 等不关注类，命中即弃）；keep_keywords 后判（设备/邮件服务器/系统/知名应用，命中任一才保留）。",
   "rss_sources": [
     { "name": "The Hacker News", "group": "国际安全媒体", "url": "https://feeds.feedburner.com/TheHackersNews", "filter": true, "days": 7, "enabled": true },
     { "name": "BleepingComputer", "group": "国际安全媒体", "url": "https://www.bleepingcomputer.com/feed/", "filter": true, "days": 7, "enabled": true },
@@ -14,6 +14,61 @@
     { "name": "SANS ISC", "group": "厂商研究与实验室", "url": "https://isc.sans.edu/rssfeed.xml", "filter": true, "days": 7, "enabled": true },
     { "name": "Check Point Research", "group": "厂商公告", "url": "https://research.checkpoint.com/feed/", "filter": true, "days": 7, "enabled": true },
     { "name": "FortiGuard Labs", "group": "厂商公告", "url": "https://www.fortiguard.com/rss/ir.xml", "filter": true, "days": 7, "enabled": true },
-    { "name": "Palo Alto PSIRT", "group": "厂商公告", "url": "https://security.paloaltonetworks.com/rss.xml", "filter": true, "days": 7, "enabled": true }
-  ]
+    { "name": "Palo Alto PSIRT", "group": "厂商公告", "url": "https://security.paloaltonetworks.com/rss.xml", "filter": true, "days": 7, "enabled": true },
+    { "name": "ZDI Published Advisories", "group": "漏洞披露平台", "url": "https://www.zerodayinitiative.com/rss/published/", "filter": true, "days": 7, "enabled": true }
+  ],
+  "nvd": {
+    "enabled": true,
+    "group": "漏洞披露平台",
+    "days": 2,
+    "min_score": 9.0,
+    "drop_keywords": [
+      "android app", "android application", "app for android", "application for android",
+      "ios app", "ios application", "app for ios", "application for ios",
+      "iphone app", "ipad app", "mobile app", "mobile application",
+      "wordpress plugin", "wordpress theme"
+    ],
+    "keep_keywords": [
+      "router", "firewall", "vpn", "gateway", "switch", "access point", "wireless controller",
+      "firmware", "embedded", "iot", "nas", "camera", "dvr", "nvr", "printer",
+      "plc", "scada", "hmi", "rtu", "modbus", "opc ua", "appliance", "load balancer",
+      "utm", "ids", "ips", "waf", "baseband", "bootloader", "bios", "uefi", "bmc", "ipmi",
+      "idrac", "ilo", "cisco", "fortinet", "forti", "palo alto", "pan-os", "draytek", "vigor",
+      "tp-link", "netgear", "d-link", "linksys", "asuswrt", "asus router", "mikrotik", "routeros",
+      "ubiquiti", "unifi", "juniper", "junos", "sonicwall", "watchguard", "sophos",
+      "check point", "big-ip", "f5 ", "netscaler", "ivanti", "pulse secure", "zyxel",
+      "qnap", "synology", "hikvision", "dahua", "hanwha", "supermicro", "aruba", "citrix",
+      "barracuda", "hillstone", "sangfor", "h3c", "huawei", "zte", "ruijie", "tenda",
+      "siemens", "rockwell", "schneider", "abb ", "honeywell", "omron", "mitsubishi",
+      "advantech", "codesys", "wincc", "delta electronics", "wago", "phoenix contact", "moxa",
+      "dell emc", "hpe", "lenovo",
+      "exchange server", "microsoft exchange", "exchange online", "postfix", "exim", "dovecot",
+      "sendmail", "zimbra", "hmailserver", "mailenable", "kerio", "mdaemon", "icewarp",
+      "axigen", "iredmail", "fortimail", "proofpoint", "mimecast", "email security",
+      "mail security", "spamassassin", "roundcube", "mail server", "smtp server",
+      "imap server", "pop3 server", "horde groupware", "coremail", "squirrelmail", "snappymail",
+      "windows", "linux kernel", "ubuntu", "debian", "red hat", "rhel", "centos", "suse",
+      "macos", "freebsd", "chromeos", "chrome os", "esxi", "vcenter", "vsphere", "hyper-v",
+      "kvm", "kubernetes", "docker", "containerd", "runc", "openshift", "systemd", "glibc",
+      "openssl", "sudo", "polkit", "grub", "samba", "active directory", "domain controller",
+      "sql server", "oracle database", "mysql", "postgresql", "mariadb", "redis", "mongodb",
+      "elasticsearch", "netweaver", "sap ", "websphere", "weblogic", "tomcat", "jboss",
+      "wildfly", "iis", "apache http", "nginx", "haproxy", "varnish", "dnsmasq", "powerdns",
+      "openvpn", "wireguard", "strongswan", "openssh", "ansible", "terraform", "vault",
+      "consul", "grafana", "prometheus", "zabbix", "nagios", "splunk", "kafka", "rabbitmq",
+      "jenkins", "gitlab", "jira", "confluence", "sharepoint", "node.js", "php", "dotnet",
+      ".net", "jdk", "openjdk", "python", "ruby on rails", "django", "laravel", "spring",
+      "curl", "libcurl", "openstack", "proxmox", "nutanix", "vmware", "hypervisor",
+      "chrome", "firefox", "microsoft edge", "safari", "microsoft office", "ms office",
+      "microsoft word", "microsoft excel", "microsoft powerpoint", "outlook", "adobe",
+      "acrobat", "zoom", "webex", "teams", "slack", "winrar", "7-zip", "notepad++",
+      "visual studio", "vscode", "filezilla", "winscp", "thunderbird", "foxit", "wps",
+      "teamviewer", "anydesk", "rustdesk", "splashtop", "navicat", "xshell", "securecrt",
+      "finalshell", "putty", "cyberduck", "dingtalk", "wechat", "钉钉", "企业微信", "微信",
+      "向日葵", "todesk", "crowdstrike", "sentinelone", "defender", "kaspersky",
+      "trend micro", "avast", "bitdefender", "eset", "malwarebytes", "acronis", "veeam",
+      "veritas", "commvault", "solarwinds", "manageengine", "servicenow", "oracle", "ibm ",
+      "apache ", "xen"
+    ]
+  }
 }
