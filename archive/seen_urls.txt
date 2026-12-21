@@ -1472,3 +1472,6 @@ https://mp.weixin.qq.com/s/7tyAnV7ibOlO4tV2YiPlUw
 https://mp.weixin.qq.com/s/Z-57Vdwsk47Vpp9CmU6Wdw
 https://mp.weixin.qq.com/s/fc2qShzXEEh_Kfxf-S--0Q
 https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/
+https://mp.weixin.qq.com/s/GYcTxumw50Gurvx34N_XFQ
+https://mp.weixin.qq.com/s/OH75xEdvzPHpj2mcdUuJAA
+https://mp.weixin.qq.com/s/8nMEMR5GELKK5N1kG1ltKg
