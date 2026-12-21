@@ -1499,3 +1499,11 @@ https://nvd.nist.gov/vuln/detail/CVE-2026-156317
 https://securelist.com/structured-approach-to-siem-operations/122372/
 https://mp.weixin.qq.com/s/puxxlCUnNNl1J7ds92xzBQ
 https://mp.weixin.qq.com/s/A6xpxCNm4Y_31OvLngONsQ
+https://mp.weixin.qq.com/s/lCXBkAmDfamgtfkUcjMClg
+https://mp.weixin.qq.com/s/snfhKyEPus6IehltIfMdoA
+https://mp.weixin.qq.com/s/SUPX0togHgPsed1OMHvIEA
+https://mp.weixin.qq.com/s/TVfisJV44_DoDi-UUIkyBA
+https://mp.weixin.qq.com/s/MjxqM0J3Z1SzBXFFTeKnLA
+https://mp.weixin.qq.com/s/TiDS--nmv9B57JNXbNdUog
+https://mp.weixin.qq.com/s/TYG40C2xnOzVKT4BW3u_Zg
+https://www.helpnetsecurity.com/2026/12/21/konami-data-breach-2-24-million-accounts/
