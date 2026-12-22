@@ -1606,3 +1606,10 @@ https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-br
 https://www.helpnetsecurity.com/2026/12/22/airia-ai-agent-identity/
 https://nvd.nist.gov/vuln/detail/CVE-2026-11599
 https://nvd.nist.gov/vuln/detail/CVE-2026-156354
+https://nvd.nist.gov/vuln/detail/CVE-2026-156254
+https://nvd.nist.gov/vuln/detail/CVE-2026-157272
+https://nvd.nist.gov/vuln/detail/CVE-2026-157278
+https://nvd.nist.gov/vuln/detail/CVE-2026-157298
+https://nvd.nist.gov/vuln/detail/CVE-2026-157310
+https://nvd.nist.gov/vuln/detail/CVE-2026-157311
+https://nvd.nist.gov/vuln/detail/CVE-2026-157312
