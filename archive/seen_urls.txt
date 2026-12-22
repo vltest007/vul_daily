@@ -1598,3 +1598,11 @@ https://nvd.nist.gov/vuln/detail/CVE-2020-37292
 https://nvd.nist.gov/vuln/detail/CVE-2020-37293
 https://nvd.nist.gov/vuln/detail/CVE-2021-48010
 https://nvd.nist.gov/vuln/detail/CVE-2026-151466
+https://mp.weixin.qq.com/s/i9AYZE4QNWQYyzmYq3LqLg
+https://mp.weixin.qq.com/s/yw07Y4jfX2XB0UXpcn5rxA
+https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html
+https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/
+https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/
+https://www.helpnetsecurity.com/2026/12/22/airia-ai-agent-identity/
+https://nvd.nist.gov/vuln/detail/CVE-2026-11599
+https://nvd.nist.gov/vuln/detail/CVE-2026-156354
