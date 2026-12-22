@@ -1613,3 +1613,4 @@ https://nvd.nist.gov/vuln/detail/CVE-2026-157298
 https://nvd.nist.gov/vuln/detail/CVE-2026-157310
 https://nvd.nist.gov/vuln/detail/CVE-2026-157311
 https://nvd.nist.gov/vuln/detail/CVE-2026-157312
+https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/
