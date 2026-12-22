@@ -1533,3 +1533,13 @@ https://nvd.nist.gov/vuln/detail/CVE-2026-154311
 https://nvd.nist.gov/vuln/detail/CVE-2026-156925
 https://nvd.nist.gov/vuln/detail/CVE-2026-156935
 https://nvd.nist.gov/vuln/detail/CVE-2026-156964
+https://mp.weixin.qq.com/s/3nrCFM8urRcFrlFx2lb4vw
+https://mp.weixin.qq.com/s/pESB8KP9NgBbr4nOv7H00w
+https://mp.weixin.qq.com/s/47dra1_KLtx0UHMni4Pk-Q
+https://mp.weixin.qq.com/s/BS9wdsO4AuXBebctLI1JsA
+https://mp.weixin.qq.com/s/b7Hjc-yir_uH8hX4kDqn1A
+https://mp.weixin.qq.com/s/PB-_x10NF088sJ2r4D2UYg
+https://mp.weixin.qq.com/s/yxHCJOOYqeOCj_9A6xPXbQ
+https://mp.weixin.qq.com/s/kcd4HXodw-PoqroZqR-xLw
+https://mp.weixin.qq.com/s/SAIt0TgDLH6KH_iMLWrjiw
+https://mp.weixin.qq.com/s/ENocWRqnUQWTlaxkFg--yQ
