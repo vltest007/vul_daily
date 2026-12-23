@@ -1643,3 +1643,8 @@ https://nvd.nist.gov/vuln/detail/CVE-2026-149110
 https://nvd.nist.gov/vuln/detail/CVE-2026-102738
 https://nvd.nist.gov/vuln/detail/CVE-2026-142621
 https://nvd.nist.gov/vuln/detail/CVE-2026-158192
+https://mp.weixin.qq.com/s/ZDHCwNw6scp9uYWBaRCngg
+https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/
+https://nvd.nist.gov/vuln/detail/CVE-2026-113805
+https://nvd.nist.gov/vuln/detail/CVE-2026-157164
+https://nvd.nist.gov/vuln/detail/CVE-2026-158251
