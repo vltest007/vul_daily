@@ -1687,3 +1687,15 @@ https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497219&idx=1&sn=2b69a7
 https://mp.weixin.qq.com/s/dYOIzLPmbmupLf4bfWpeDw
 https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/
 https://nvd.nist.gov/vuln/detail/CVE-2026-146269
+https://mp.weixin.qq.com/s/6Sw8bJQPQawvhFVrVTctCQ
+https://mp.weixin.qq.com/s/uo0yP9WsM3k59Klrt2rrmw
+https://mp.weixin.qq.com/s/yHSv1Di6jCn8sfQeSRTjow
+https://mp.weixin.qq.com/s/6I-FQvyCOpg__sm3D-t3xA
+https://mp.weixin.qq.com/s/Px3nOWcojroshjg-rVy3fw
+https://mp.weixin.qq.com/s/OXBb1fFxD6q49TruLA71lQ
+https://mp.weixin.qq.com/s/4xrxexfHL-Pfuenwv_r7SQ
+https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/
+https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/
+https://www.helpnetsecurity.com/2026/12/23/securing-enterprise-ai-video/
+https://nvd.nist.gov/vuln/detail/CVE-2026-158271
+https://nvd.nist.gov/vuln/detail/CVE-2026-158339
