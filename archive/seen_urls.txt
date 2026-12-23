@@ -1712,3 +1712,7 @@ https://mp.weixin.qq.com/s/hoorF2DHpZVoZbwXetkU-A
 https://mp.weixin.qq.com/s/dDI1TXaaMqk_VOUNVwMZ-w
 https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/
 https://mp.weixin.qq.com/s/rUviiW72XxE1aYZNqfLWlg
+https://mp.weixin.qq.com/s/3TlKb5qamOiQnPWnZZGIUg
+https://mp.weixin.qq.com/s/QlIvYEkplb2KLqWet-VNMg
+https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html
+https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html
