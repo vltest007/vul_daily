@@ -1662,3 +1662,9 @@ https://mp.weixin.qq.com/s/4kilj1NmpPfpk9d-mS5k2g
 https://mp.weixin.qq.com/s/Xw5Tdt-NnTe25acC6U-wXA
 https://mp.weixin.qq.com/s/9-lWhggPPb6GP87QpdhFCg
 https://mp.weixin.qq.com/s/cz-mOdCs5Eu29ROKx5o5Qg
+https://mp.weixin.qq.com/s/fWwbW7f4LNmpXV2o-wp85Q
+https://mp.weixin.qq.com/s/vkjk6udksNCYlFj4XvMIzQ
+https://mp.weixin.qq.com/s/nF6HrpC_hUkYVg3VheSvww
+https://mp.weixin.qq.com/s/66ishq20JdqiMLG47fNDJQ
+https://security.paloaltonetworks.com/CVE-2026-111497
+https://security.paloaltonetworks.com/CVE-2026-109618
