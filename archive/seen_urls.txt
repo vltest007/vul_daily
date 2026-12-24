@@ -1760,3 +1760,7 @@ https://mp.weixin.qq.com/s/EbQxmvMS1s4c7DwGz2u-yw
 https://mp.weixin.qq.com/s/joEUkyX47OgleA9G62Ba1Q
 https://mp.weixin.qq.com/s/QiGxkABKvUGgngxG0IwVbg
 https://nvd.nist.gov/vuln/detail/CVE-2026-155723
+https://mp.weixin.qq.com/s/S52MdssqTOEAmpwKMiLKfQ
+https://mp.weixin.qq.com/s/ozP5g68pLoOuI6XrAxL7dQ
+https://mp.weixin.qq.com/s/XDkqwTLG8-CS0M8gmXrJTw
+https://nvd.nist.gov/vuln/detail/CVE-2026-159120
