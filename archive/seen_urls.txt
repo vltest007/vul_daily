@@ -1747,3 +1747,7 @@ https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html
 https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/
 https://nvd.nist.gov/vuln/detail/CVE-2026-158986
 https://nvd.nist.gov/vuln/detail/CVE-2026-158987
+https://mp.weixin.qq.com/s/TBrtQv8Aa1_EpKASJbnnNA
+https://mp.weixin.qq.com/s/eqJnMh6IC4Xdq9ReYrp6lw
+https://nvd.nist.gov/vuln/detail/CVE-2026-155818
+https://nvd.nist.gov/vuln/detail/CVE-2026-155832
