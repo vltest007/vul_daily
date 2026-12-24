@@ -1807,3 +1807,8 @@ https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-sou
 https://securelist.com/operation-system-vulnerability-management/122477/
 https://nvd.nist.gov/vuln/detail/CVE-2026-159278
 https://nvd.nist.gov/vuln/detail/CVE-2026-155576
+https://mp.weixin.qq.com/s/jiI56fp078xANiKR1FHfKw
+https://nvd.nist.gov/vuln/detail/CVE-2020-37295
+https://nvd.nist.gov/vuln/detail/CVE-2026-159420
+https://nvd.nist.gov/vuln/detail/CVE-2026-159421
+https://nvd.nist.gov/vuln/detail/CVE-2026-159443
