@@ -1764,3 +1764,15 @@ https://mp.weixin.qq.com/s/S52MdssqTOEAmpwKMiLKfQ
 https://mp.weixin.qq.com/s/ozP5g68pLoOuI6XrAxL7dQ
 https://mp.weixin.qq.com/s/XDkqwTLG8-CS0M8gmXrJTw
 https://nvd.nist.gov/vuln/detail/CVE-2026-159120
+https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494570&idx=2&sn=7a1f690d7216552158bae55916361d1e
+https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494570&idx=1&sn=eff2750355f3e7a2e0e9cc792481e51c
+https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247528020&idx=1&sn=65041475bb8c3c3de2451fdcac1013f6
+https://mp.weixin.qq.com/s?__biz=MzU5MTM5MTQ2MA==&mid=2247496306&idx=1&sn=06405111dfca5e1e0d9207802cd30fcd
+https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080473&idx=2&sn=e31afa07a640e7648616f8afa34b3d7f
+https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508506&idx=1&sn=29788290767bf95a13154c7f10b61d05
+https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526760&idx=1&sn=6bc61f155815f66db7d80798c2b55d01
+https://mp.weixin.qq.com/s/RaZv3Xs2C67IbqmseEGFcw
+https://mp.weixin.qq.com/s/oFvjB-_3hnrG9Xj8JLGYcw
+https://mp.weixin.qq.com/s/BN450TL8BAIDT1NsBPyJWg
+https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html
+https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/
