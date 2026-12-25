@@ -426,5 +426,7 @@
   "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian ｜ 谷歌发现隐藏在 Ubuntu 与 Debian 发行的 Anacron 软件包中的 Linux 后门",
   "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap ｜ iOS 证书缺陷可致附近攻击者迫使 iPhone 无需点击即打开 AirDrop 投送的 PDF",
   "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track ｜ 研究人员发现 3 个 wolfSSL 客户端证书绕过漏洞，全部已修复但未分配 CVE 编号可供追踪",
-  "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux ｜ 谷歌发现潜伏一年的 Anacron 后门，影响 Debian、Ubuntu 与 Kali Linux"
+  "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux ｜ 谷歌发现潜伏一年的 Anacron 后门，影响 Debian、Ubuntu 与 Kali Linux",
+  "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version ｜ Adminer 修复严重预认证 RCE 漏洞，但官方 Docker 镜像仍搭载存在漏洞的版本",
+  "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds ｜ 黑客利用 Coinbase 充值处理缺陷窃取企业资金"
 }
