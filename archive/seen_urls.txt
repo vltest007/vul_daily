@@ -1833,3 +1833,5 @@ https://mp.weixin.qq.com/s/W_1ZM_ODPaUily2BXwoW0Q
 https://mp.weixin.qq.com/s/ZQlc2tJE-lVspssfPmZq3w
 https://mp.weixin.qq.com/s/JZWBZsXePMSrBa1ZsL2wcw
 https://mp.weixin.qq.com/s/ZiQDPIdKIxZKWEWmg4gEdw
+https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html
+https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html
