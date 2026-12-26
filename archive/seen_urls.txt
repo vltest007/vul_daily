@@ -1908,3 +1908,6 @@ https://mp.weixin.qq.com/s/tzRJsZ0SX4lmDE8GCCBq4g
 https://mp.weixin.qq.com/s/KKwrP7r0XM5hNhhUdOVHbQ
 https://mp.weixin.qq.com/s/WMdzjLtiVsS7TLtZ6sSYbw
 https://mp.weixin.qq.com/s/gZ7xhN6hwXWr45ru5Kb9vA
+https://mp.weixin.qq.com/s/fyfzhqrbXqgTlm1axL8q1Q
+https://mp.weixin.qq.com/s/3YqsVYXDTtHHj-nOE8Ps0A
+https://nvd.nist.gov/vuln/detail/CVE-2026-160205
