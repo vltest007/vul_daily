@@ -1915,3 +1915,4 @@ https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-e
 https://nvd.nist.gov/vuln/detail/CVE-2026-160212
 https://nvd.nist.gov/vuln/detail/CVE-2026-160222
 https://nvd.nist.gov/vuln/detail/CVE-2026-160227
+https://nvd.nist.gov/vuln/detail/CVE-2026-156692
