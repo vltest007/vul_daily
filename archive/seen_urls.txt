@@ -1919,3 +1919,8 @@ https://nvd.nist.gov/vuln/detail/CVE-2026-156692
 https://nvd.nist.gov/vuln/detail/CVE-2026-156691
 https://mp.weixin.qq.com/s/MhdwwfXxVqpJr_aBRp96Fg
 https://mp.weixin.qq.com/s/wrW4vi8AG9Y1NDZzCLrucQ
+https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486626&idx=1&sn=257f0db105d1fcfd5ff9684417102394
+https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451193191&idx=2&sn=fc4298083aa62a0c4a51657d2c9e3ab9
+https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625690&idx=1&sn=66f0dbe324c116465e0c559c8e43b750
+https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080508&idx=3&sn=2d5af18b72591fa5b4c7dd7d9a2bac84
+https://mp.weixin.qq.com/s/fT0KB6A-EeHIa_2vViAj_g
