@@ -1936,3 +1936,4 @@ https://nvd.nist.gov/vuln/detail/CVE-2026-160551
 https://nvd.nist.gov/vuln/detail/CVE-2026-160579
 https://mp.weixin.qq.com/s/OjKYuq50r2I-HrsA3fB6MA
 https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/
+https://nvd.nist.gov/vuln/detail/CVE-2026-160242
