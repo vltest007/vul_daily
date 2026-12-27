@@ -1917,3 +1917,5 @@ https://nvd.nist.gov/vuln/detail/CVE-2026-160222
 https://nvd.nist.gov/vuln/detail/CVE-2026-160227
 https://nvd.nist.gov/vuln/detail/CVE-2026-156692
 https://nvd.nist.gov/vuln/detail/CVE-2026-156691
+https://mp.weixin.qq.com/s/MhdwwfXxVqpJr_aBRp96Fg
+https://mp.weixin.qq.com/s/wrW4vi8AG9Y1NDZzCLrucQ
