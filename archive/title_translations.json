@@ -458,5 +458,7 @@
   "CVE-2026-160697: LeedRSS Leed before 1.16.1 allows unauthenticated remote code execution because the installPlugin action in action.php omits an...": "CVE-2026-160697: LeedRSS Leed before 1.16.1 allows unauthenticated remote code execution because the installPlugin action in action.php omits an... ｜ CVE-2026-160697：LeedRSS Leed 1.16.1 之前版本存在未认证远程代码执行，因 action.php 中的 installPlugin 操作缺少……",
   "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled ｜ Apache ActiveMQ 严重漏洞允许对启用 WebSockets 的 Broker 发起未认证 RCE",
   "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public ｜ HaloPSA 免登录漏洞利用公开后，Halo 将整个托管 PSA 平台下线",
-  "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved ｜ 入侵者攻破 Mistral AI 的 Vibe 沙箱，客户代码与密钥泄露问题悬而未决"
+  "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved ｜ 入侵者攻破 Mistral AI 的 Vibe 沙箱，客户代码与密钥泄露问题悬而未决",
+  "Free open-source scanner finds AWS roles that can make themselves admin": "Free open-source scanner finds AWS roles that can make themselves admin ｜ 免费开源扫描器发现可自我提权为管理员的 AWS 角色",
+  "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks ｜ PaperCut NG/MF 零日漏洞在 AI 辅助攻击中遭利用"
 }
