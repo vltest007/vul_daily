@@ -2005,3 +2005,13 @@ https://mp.weixin.qq.com/s/ML25KTvZjde2RifpkdWNHw
 https://mp.weixin.qq.com/s/d0kRlbr7ibKQTjgtF15vCg
 https://mp.weixin.qq.com/s/XhLhRXL2uWt6Y4eME_gy5g
 https://mp.weixin.qq.com/s/JT_9aG-qRwFlQymIhbslLw
+https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html
+https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html
+https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation
+https://nvd.nist.gov/vuln/detail/CVE-2026-160826
+https://nvd.nist.gov/vuln/detail/CVE-2026-160829
+https://nvd.nist.gov/vuln/detail/CVE-2026-160850
+https://nvd.nist.gov/vuln/detail/CVE-2026-160872
+https://nvd.nist.gov/vuln/detail/CVE-2026-160890
+https://nvd.nist.gov/vuln/detail/CVE-2026-160960
+https://nvd.nist.gov/vuln/detail/CVE-2026-160967
