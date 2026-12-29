@@ -2096,3 +2096,7 @@ https://mp.weixin.qq.com/s/CdFUDlB6CVe7wtpT514XTg
 https://mp.weixin.qq.com/s/lRvSPD6P25Ru9410N2j9HQ
 https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html
 https://nvd.nist.gov/vuln/detail/CVE-2026-155619
+https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/
+https://nvd.nist.gov/vuln/detail/CVE-2026-162065
+https://nvd.nist.gov/vuln/detail/CVE-2026-162076
+https://nvd.nist.gov/vuln/detail/CVE-2026-162078
