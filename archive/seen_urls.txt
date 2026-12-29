@@ -2026,3 +2026,10 @@ https://mp.weixin.qq.com/s/nDbaACSUSr5NFLJVPXRB8g
 https://nvd.nist.gov/vuln/detail/CVE-2026-160777
 https://nvd.nist.gov/vuln/detail/CVE-2026-161211
 https://nvd.nist.gov/vuln/detail/CVE-2026-161273
+https://mp.weixin.qq.com/s/1N4ugW-Qj8zHV2e0wpsEHA
+https://mp.weixin.qq.com/s/p1w_FZE3kMl2uvQ5HjFVEg
+https://mp.weixin.qq.com/s/sKf-QUd-EORtvz2EI276yA
+https://mp.weixin.qq.com/s/8Se3g1PZBTGF_Kz9CHHGyw
+https://mp.weixin.qq.com/s/yQbkQsrvkHabKsDnbOY8WQ
+https://mp.weixin.qq.com/s/ZAIGS5_XR8s4CgwN1DlcQg
+https://mp.weixin.qq.com/s/bez5N-ohdzVQfVCY12JREQ
