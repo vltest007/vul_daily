@@ -2018,3 +2018,11 @@ https://nvd.nist.gov/vuln/detail/CVE-2026-160967
 https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/
 https://nvd.nist.gov/vuln/detail/CVE-2026-161180
 https://nvd.nist.gov/vuln/detail/CVE-2026-160357
+https://mp.weixin.qq.com/s/n41aggYYn4VYodA5X2wQNw
+https://mp.weixin.qq.com/s/RoVZ3i7JLmKpZPR61l6zQA
+https://mp.weixin.qq.com/s/M5e_bFNhHVFhfMQLELa7Mw
+https://mp.weixin.qq.com/s/Ye5YA1lr1jnET2-0jAN_DA
+https://mp.weixin.qq.com/s/nDbaACSUSr5NFLJVPXRB8g
+https://nvd.nist.gov/vuln/detail/CVE-2026-160777
+https://nvd.nist.gov/vuln/detail/CVE-2026-161211
+https://nvd.nist.gov/vuln/detail/CVE-2026-161273
