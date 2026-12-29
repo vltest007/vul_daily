@@ -2091,3 +2091,6 @@ https://nvd.nist.gov/vuln/detail/CVE-2026-161548
 https://nvd.nist.gov/vuln/detail/CVE-2026-161556
 https://nvd.nist.gov/vuln/detail/CVE-2026-161571
 https://nvd.nist.gov/vuln/detail/CVE-2026-133670
+https://mp.weixin.qq.com/s/uTZ0TUe0atPDW51t4lY8cw
+https://mp.weixin.qq.com/s/CdFUDlB6CVe7wtpT514XTg
+https://mp.weixin.qq.com/s/lRvSPD6P25Ru9410N2j9HQ
