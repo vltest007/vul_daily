@@ -2100,3 +2100,17 @@ https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw
 https://nvd.nist.gov/vuln/detail/CVE-2026-162065
 https://nvd.nist.gov/vuln/detail/CVE-2026-162076
 https://nvd.nist.gov/vuln/detail/CVE-2026-162078
+https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/
+https://nvd.nist.gov/vuln/detail/CVE-2026-128840
+https://nvd.nist.gov/vuln/detail/CVE-2026-135274
+https://nvd.nist.gov/vuln/detail/CVE-2026-156475
+https://nvd.nist.gov/vuln/detail/CVE-2026-151086
+https://nvd.nist.gov/vuln/detail/CVE-2026-154397
+https://nvd.nist.gov/vuln/detail/CVE-2026-135460
+https://nvd.nist.gov/vuln/detail/CVE-2026-136273
+https://nvd.nist.gov/vuln/detail/CVE-2026-155563
+https://nvd.nist.gov/vuln/detail/CVE-2026-155611
+https://nvd.nist.gov/vuln/detail/CVE-2026-61522
+https://nvd.nist.gov/vuln/detail/CVE-2026-65691
+https://nvd.nist.gov/vuln/detail/CVE-2026-89014
+https://nvd.nist.gov/vuln/detail/CVE-2026-89015
