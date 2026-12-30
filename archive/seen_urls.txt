@@ -2204,3 +2204,7 @@ https://thehackernews.com/2026/12/ubiquiti-patches-critical.html
 https://nvd.nist.gov/vuln/detail/CVE-2026-157741
 https://nvd.nist.gov/vuln/detail/CVE-2026-157840
 https://nvd.nist.gov/vuln/detail/CVE-2026-162177
+https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/
+https://nvd.nist.gov/vuln/detail/CVE-2026-162178
+https://nvd.nist.gov/vuln/detail/CVE-2026-162566
+https://nvd.nist.gov/vuln/detail/CVE-2026-71999
