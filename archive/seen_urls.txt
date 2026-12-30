@@ -2208,3 +2208,7 @@ https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vu
 https://nvd.nist.gov/vuln/detail/CVE-2026-162178
 https://nvd.nist.gov/vuln/detail/CVE-2026-162566
 https://nvd.nist.gov/vuln/detail/CVE-2026-71999
+https://nvd.nist.gov/vuln/detail/CVE-2026-160305
+https://nvd.nist.gov/vuln/detail/CVE-2026-160338
+https://nvd.nist.gov/vuln/detail/CVE-2026-160431
+https://nvd.nist.gov/vuln/detail/CVE-2026-162192
