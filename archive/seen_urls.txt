@@ -2147,3 +2147,8 @@ https://mp.weixin.qq.com/s/5aSO6AXR4PckO1Mk-8c1Ug
 https://mp.weixin.qq.com/s/V_xlyLr4g_r-S4RI5PfWYw
 https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html
 https://www.helpnetsecurity.com/2026/12/30/hottest-cybersecurity-open-source-tools-of-the-month-december-2026/
+https://mp.weixin.qq.com/s/gjYP_A52mNI7nHnf4cte2A
+https://mp.weixin.qq.com/s/uhCHCJadh9DKZU6XanS8EA
+https://mp.weixin.qq.com/s/RZutujqDk5dOMt4T4HbeFw
+https://mp.weixin.qq.com/s/r_wRhdpkNH4i0UvGy_X81Q
+https://nvd.nist.gov/vuln/detail/CVE-2026-160458
