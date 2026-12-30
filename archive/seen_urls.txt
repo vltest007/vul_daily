@@ -2135,3 +2135,7 @@ https://mp.weixin.qq.com/s/S-KHZvKHJvzHT-q7uVbV1A
 https://mp.weixin.qq.com/s/qEQQjsPsKwlklr2jo1YvYg
 https://mp.weixin.qq.com/s/TaYJQ-OeRH3bk25cD7EKSg
 https://nvd.nist.gov/vuln/detail/CVE-2023-54432
+https://mp.weixin.qq.com/s/U39lXagL3S7Igi-oSUENIQ
+https://mp.weixin.qq.com/s/A0sRe93jlvHHc360CPDzgg
+https://mp.weixin.qq.com/s/5TuxP1Z9ss3bww8KRryNKw
+https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html
