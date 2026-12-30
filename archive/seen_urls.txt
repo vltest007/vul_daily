@@ -2199,3 +2199,8 @@ https://nvd.nist.gov/vuln/detail/CVE-2026-162129
 https://nvd.nist.gov/vuln/detail/CVE-2026-162435
 https://nvd.nist.gov/vuln/detail/CVE-2026-162487
 https://nvd.nist.gov/vuln/detail/CVE-2026-147485
+https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html
+https://thehackernews.com/2026/12/ubiquiti-patches-critical.html
+https://nvd.nist.gov/vuln/detail/CVE-2026-157741
+https://nvd.nist.gov/vuln/detail/CVE-2026-157840
+https://nvd.nist.gov/vuln/detail/CVE-2026-162177
