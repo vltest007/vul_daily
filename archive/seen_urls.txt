@@ -2220,3 +2220,9 @@ https://mp.weixin.qq.com/s/OKju6YIOF3tPurbmrpdDrg
 https://mp.weixin.qq.com/s/bxm8pck6Jzkv4FbgZDlRSw
 https://mp.weixin.qq.com/s/NrGX62snsarnjv4bZFNtjg
 https://mp.weixin.qq.com/s/-E1g1rSOUUu5BiBJ6CUX9Q
+https://mp.weixin.qq.com/s/_ydb-_YsjCLwLSV-_9W9Qg
+https://mp.weixin.qq.com/s/N9SK3ZwHoBUYqwinnZHLtQ
+https://mp.weixin.qq.com/s/U9vVHsVvIz4402WNyjRZpg
+https://mp.weixin.qq.com/s/iy2i52jByYs90eMXNYj4Sg
+https://nvd.nist.gov/vuln/detail/CVE-2026-162900
+https://nvd.nist.gov/vuln/detail/CVE-2026-162901
