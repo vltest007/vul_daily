@@ -2286,3 +2286,5 @@ https://nvd.nist.gov/vuln/detail/CVE-2026-163495
 https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html
 https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/
 https://nvd.nist.gov/vuln/detail/CVE-2026-163604
+https://nvd.nist.gov/vuln/detail/CVE-2026-162950
+https://nvd.nist.gov/vuln/detail/CVE-2026-162952
