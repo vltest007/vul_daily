@@ -2288,3 +2288,4 @@ https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-
 https://nvd.nist.gov/vuln/detail/CVE-2026-163604
 https://nvd.nist.gov/vuln/detail/CVE-2026-162950
 https://nvd.nist.gov/vuln/detail/CVE-2026-162952
+https://nvd.nist.gov/vuln/detail/CVE-2026-162960
