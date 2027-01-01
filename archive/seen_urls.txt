@@ -2295,3 +2295,6 @@ https://mp.weixin.qq.com/s/lmdg_lsETnV24ppXgb0MGw
 https://mp.weixin.qq.com/s/PlusIf64py4RR5sCNNibEA
 https://mp.weixin.qq.com/s/oHBoQ8IdM7et_xD24qm8Qg
 https://nvd.nist.gov/vuln/detail/CVE-2026-163768
+https://mp.weixin.qq.com/s/kI9qdttqimrq6u0Hkjn9OA
+https://mp.weixin.qq.com/s/2t8cw805o1MH5L-4icDSbQ
+https://mp.weixin.qq.com/s/6d8z_AKbdWU7MuyIR8nSxQ
