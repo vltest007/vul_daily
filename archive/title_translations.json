@@ -584,5 +584,6 @@
   "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation ｜ CISA 责令联邦机构在 1 月 3 日前修补 HaloPSA，该漏洞正遭在野利用",
   "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens ｜ Zapier 数据泄露事件致客户记录暴露，API 密钥与访问令牌或已遭窃取",
   "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count ｜ 2027 年 AI 驱动的自主渗透测试：为什么可利用性证明胜过漏洞数量",
-  "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies ｜ 新型 iOS 漏洞利用工具包 \"d0wnp0ur\" 瞄准 iPhone 窃取会话 Cookie"
+  "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies ｜ 新型 iOS 漏洞利用工具包 \"d0wnp0ur\" 瞄准 iPhone 窃取会话 Cookie",
+  "CVE-2026-163919: jmal-cloud-server before 2.16.11 contains a path traversal vulnerability in MultipartUpload that allows attackers holding a folder share...": "CVE-2026-163919: jmal-cloud-server before 2.16.11 contains a path traversal vulnerability in MultipartUpload that allows attackers holding a folder share... ｜ CVE-2026-163919：jmal-cloud-server 2.16.11 之前版本在 MultipartUpload 中存在路径遍历漏洞，持有文件夹共享权限的攻击者可……"
 }
