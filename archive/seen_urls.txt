@@ -2321,3 +2321,4 @@ https://nvd.nist.gov/vuln/detail/CVE-2026-163973
 https://nvd.nist.gov/vuln/detail/CVE-2027-26760
 https://nvd.nist.gov/vuln/detail/CVE-2026-156503
 https://nvd.nist.gov/vuln/detail/CVE-2026-163799
+https://nvd.nist.gov/vuln/detail/CVE-2026-163802
