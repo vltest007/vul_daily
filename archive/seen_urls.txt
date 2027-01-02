@@ -2333,3 +2333,4 @@ https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247522018&idx=2&sn=644ae6
 https://mp.weixin.qq.com/s?__biz=MzkyNzcxNTczNA==&mid=2247488546&idx=1&sn=b2db1a8e316551714dbdab4d3ad38a14
 https://mp.weixin.qq.com/s/JNEfhPI2apR_6KXRsRQ31A
 https://mp.weixin.qq.com/s/j6Hgld9YOSBSJvL0exTGEg
+https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html

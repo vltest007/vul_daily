@@ -593,5 +593,6 @@
   "CVE-2026-163799: A security vulnerability has been detected in D-Link DAP-1360 6.08b01/6.15E.UB01.": "CVE-2026-163799: A security vulnerability has been detected in D-Link DAP-1360 6.08b01/6.15E.UB01. ｜ CVE-2026-163799：D-Link DAP-1360 6.08b01/6.15E.UB01 中发现一个安全漏洞。",
   "CVE-2026-163802: A vulnerability has been found in D-Link DCS-932L 1.14.04.": "CVE-2026-163802: A vulnerability has been found in D-Link DCS-932L 1.14.04. ｜ CVE-2026-163802：D-Link DCS-932L 1.14.04 中发现一个漏洞。",
   "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction ｜ 新型 d0wnp0ur 漏洞利用工具包通过被入侵网站无需用户交互即可攻击 iOS 27 用户",
-  "CVE-2026-163814: A weakness has been identified in TRENDnet TEW-752DRU 1.03B01.": "CVE-2026-163814: A weakness has been identified in TRENDnet TEW-752DRU 1.03B01. ｜ CVE-2026-163814：TRENDnet TEW-752DRU 1.03B01 中发现一处弱点。"
+  "CVE-2026-163814: A weakness has been identified in TRENDnet TEW-752DRU 1.03B01.": "CVE-2026-163814: A weakness has been identified in TRENDnet TEW-752DRU 1.03B01. ｜ CVE-2026-163814：TRENDnet TEW-752DRU 1.03B01 中发现一处弱点。",
+  "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software ｜ 黑客利用 MantisBT 软件疑似零日漏洞入侵 AlmaLinux 缺陷追踪系统"
 }
