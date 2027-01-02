@@ -2325,3 +2325,4 @@ https://nvd.nist.gov/vuln/detail/CVE-2026-163802
 https://mp.weixin.qq.com/s/Ll2qdhvFft2Klbf6dw2SGw
 https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html
 https://mp.weixin.qq.com/s/by2LYPITzKKGkGiwawPtGA
+https://nvd.nist.gov/vuln/detail/CVE-2026-163814
