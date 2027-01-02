@@ -2334,3 +2334,5 @@ https://mp.weixin.qq.com/s?__biz=MzkyNzcxNTczNA==&mid=2247488546&idx=1&sn=b2db1a
 https://mp.weixin.qq.com/s/JNEfhPI2apR_6KXRsRQ31A
 https://mp.weixin.qq.com/s/j6Hgld9YOSBSJvL0exTGEg
 https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html
+https://thehackernews.com/2027/01/projectdiscovery-reveals-how-its-ai.html
+https://thehackernews.com/2027/01/foxit-breach-may-have-exposed-identity.html

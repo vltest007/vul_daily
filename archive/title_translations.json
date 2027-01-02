@@ -594,5 +594,7 @@
   "CVE-2026-163802: A vulnerability has been found in D-Link DCS-932L 1.14.04.": "CVE-2026-163802: A vulnerability has been found in D-Link DCS-932L 1.14.04. ｜ CVE-2026-163802：D-Link DCS-932L 1.14.04 中发现一个漏洞。",
   "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction ｜ 新型 d0wnp0ur 漏洞利用工具包通过被入侵网站无需用户交互即可攻击 iOS 27 用户",
   "CVE-2026-163814: A weakness has been identified in TRENDnet TEW-752DRU 1.03B01.": "CVE-2026-163814: A weakness has been identified in TRENDnet TEW-752DRU 1.03B01. ｜ CVE-2026-163814：TRENDnet TEW-752DRU 1.03B01 中发现一处弱点。",
-  "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software ｜ 黑客利用 MantisBT 软件疑似零日漏洞入侵 AlmaLinux 缺陷追踪系统"
+  "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software ｜ 黑客利用 MantisBT 软件疑似零日漏洞入侵 AlmaLinux 缺陷追踪系统",
+  "Foxit Breach May Have Exposed Identity Provider Credentials for Up to 5,000 Organizations": "Foxit Breach May Have Exposed Identity Provider Credentials for Up to 5,000 Organizations ｜ Foxit 数据泄露事件或已暴露多达 5000 家组织的身份提供商凭据",
+  "ProjectDiscovery Reveals How Its AI Agents Chained GitHub Actions Flaws to Gain Cloud RCE": "ProjectDiscovery Reveals How Its AI Agents Chained GitHub Actions Flaws to Gain Cloud RCE ｜ ProjectDiscovery 披露其 AI 智能体如何串联 GitHub Actions 缺陷链获取云端 RCE"
 }
